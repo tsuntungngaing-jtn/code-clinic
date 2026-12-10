@@ -1,0 +1,1282 @@
+{
+  "sources": [
+    {
+      "id": "pe",
+      "title": "Prompt Engineering for Generative AI",
+      "edition": "2024 年英文第 1 版",
+      "locator": "Prompt Engineering for Generative AI Future-Proof Inputs for Reliable Al Outputs (James Phoenix, Mike Taylor) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "f07e661830c02128d6545038e326fe388975f6d3f6f9ffd5d2572f5cb0941202",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 423
+    },
+    {
+      "id": "al",
+      "title": "算法",
+      "edition": "第 4 版，谢路云译",
+      "locator": "算法.第4版.pdf",
+      "sha256": "dca9abf55b37cd4dca4ae393860b5dbb9aed89a5c2dc3eefa1ab2eff5a73f2d2",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 678
+    },
+    {
+      "id": "dd",
+      "title": "Designing Data-Intensive Applications",
+      "edition": "2017 年英文第 1 版",
+      "locator": "Designing Data-Intensive Applications The Big Ideas Behind Reliable, Scalable, and Maintainable Systems (Martin Kleppmann) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "3480da3ae9a353067c574924e296bee55b63adfb4af43cbb852a98fdd91e0394",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 613
+    },
+    {
+      "id": "sr",
+      "title": "Building Secure and Reliable Systems",
+      "edition": "2020 年英文第 1 版",
+      "locator": "Building Secure and Reliable Systems Best Practices for Designing, Implementing, and Maintaining Systems (Heather Adkins, Betsy Beyer etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "644270d705c3cb66550a941f051e4f60a2360100b1456f7588f86a171d63ac3d",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 557
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-pe-concept-01",
+      "source_id": "pe",
+      "chapter": "Chapter 1. The Five Principles of Prompting",
+      "locator": "PDF 第 24 页（印刷页 4）",
+      "status": "candidate",
+      "summary": "提示的三项输入约定"
+    },
+    {
+      "id": "e-pe-concept-02",
+      "source_id": "pe",
+      "chapter": "Chapter 2. Introduction to Large Language Models for Text Generation",
+      "locator": "PDF 第 61 页（印刷页 41）",
+      "status": "candidate",
+      "summary": "文本生成模型"
+    },
+    {
+      "id": "e-pe-concept-03",
+      "source_id": "pe",
+      "chapter": "Chapter 3. Standard Practices for Text Generation with ChatGPT",
+      "locator": "PDF 第 84–86 页（印刷页 64–66）",
+      "status": "candidate",
+      "summary": "结构化文本输出"
+    },
+    {
+      "id": "e-pe-concept-04",
+      "source_id": "pe",
+      "chapter": "Chapter 4. Advanced Techniques for Text Generation with LangChain",
+      "locator": "PDF 第 154–157 页（印刷页 134–137）",
+      "status": "candidate",
+      "summary": "模板与解析器"
+    },
+    {
+      "id": "e-pe-concept-05",
+      "source_id": "pe",
+      "chapter": "Chapter 5. Vector Databases with FAISS and Pinecone",
+      "locator": "PDF 第 208–209 页（印刷页 188–189）",
+      "status": "candidate",
+      "summary": "检索增强生成"
+    },
+    {
+      "id": "e-pe-concept-06",
+      "source_id": "pe",
+      "chapter": "Chapter 6. Autonomous Agents with Memory and Tools",
+      "locator": "PDF 第 269–271 页（印刷页 249–251）",
+      "status": "candidate",
+      "summary": "代理的短期与长期记忆"
+    },
+    {
+      "id": "e-pe-concept-07",
+      "source_id": "pe",
+      "chapter": "Chapter 7. Introduction to Diffusion Models for Image Generation",
+      "locator": "PDF 第 287–289 页（印刷页 267–269）",
+      "status": "candidate",
+      "summary": "图像生成模型选型"
+    },
+    {
+      "id": "e-pe-concept-08",
+      "source_id": "pe",
+      "chapter": "Chapter 8. Standard Practices for Image Generation with Midjourney",
+      "locator": "PDF 第 303–306 页（印刷页 283–286）",
+      "status": "candidate",
+      "summary": "为生成图像指定媒介"
+    },
+    {
+      "id": "e-pe-concept-09",
+      "source_id": "pe",
+      "chapter": "Chapter 9. Advanced Techniques for Image Generation with Stable Diffusion",
+      "locator": "PDF 第 363–367 页（印刷页 343–347）",
+      "status": "candidate",
+      "summary": "图像空间约束"
+    },
+    {
+      "id": "e-pe-concept-10",
+      "source_id": "pe",
+      "chapter": "Chapter 10. Building AI-Powered Applications",
+      "locator": "PDF 第 393–395 页（印刷页 373–375）",
+      "status": "candidate",
+      "summary": "分阶段生成文章"
+    },
+    {
+      "id": "e-al-concept-01",
+      "source_id": "al",
+      "chapter": "第1章 基础",
+      "locator": "PDF 第 175–177 页（印刷页 136–138）",
+      "status": "candidate",
+      "summary": "动态连通性"
+    },
+    {
+      "id": "e-al-concept-02",
+      "source_id": "al",
+      "chapter": "第2章 排序",
+      "locator": "PDF 第 209–211 页（印刷页 170–172）",
+      "status": "candidate",
+      "summary": "数组归并排序"
+    },
+    {
+      "id": "e-al-concept-03",
+      "source_id": "al",
+      "chapter": "第3章 查找",
+      "locator": "PDF 第 308–310 页（印刷页 269–271）",
+      "status": "candidate",
+      "summary": "平衡查找树"
+    },
+    {
+      "id": "e-al-concept-04",
+      "source_id": "al",
+      "chapter": "第4章 图",
+      "locator": "PDF 第 451–454 页（印刷页 412–415）",
+      "status": "candidate",
+      "summary": "加权有向图的路径代价"
+    },
+    {
+      "id": "e-al-concept-05",
+      "source_id": "al",
+      "chapter": "第5章 字符串",
+      "locator": "PDF 第 513–516 页（印刷页 474–477）",
+      "status": "candidate",
+      "summary": "字符串键的前缀查找"
+    },
+    {
+      "id": "e-al-concept-06",
+      "source_id": "al",
+      "chapter": "第6章 背景",
+      "locator": "PDF 第 631–633 页（印刷页 592–594）",
+      "status": "candidate",
+      "summary": "通过归约复用算法"
+    },
+    {
+      "id": "e-dd-concept-01",
+      "source_id": "dd",
+      "chapter": "Chapter 1. Reliable, Scalable, and Maintainable Applications",
+      "locator": "PDF 第 32–35 页（印刷页 10–13）",
+      "status": "candidate",
+      "summary": "负载与性能"
+    },
+    {
+      "id": "e-dd-concept-02",
+      "source_id": "dd",
+      "chapter": "Chapter 2. Data Models and Query Languages",
+      "locator": "PDF 第 50–53 页（印刷页 28–31）",
+      "status": "candidate",
+      "summary": "数据模型和访问形态"
+    },
+    {
+      "id": "e-dd-concept-03",
+      "source_id": "dd",
+      "chapter": "Chapter 3. Storage and Retrieval",
+      "locator": "PDF 第 92–95 页（印刷页 70–73）",
+      "status": "candidate",
+      "summary": "日志式存储与索引"
+    },
+    {
+      "id": "e-dd-concept-04",
+      "source_id": "dd",
+      "chapter": "Chapter 4. Encoding and Evolution",
+      "locator": "PDF 第 134–137 页（印刷页 112–115）",
+      "status": "candidate",
+      "summary": "编码演进"
+    },
+    {
+      "id": "e-dd-concept-05",
+      "source_id": "dd",
+      "chapter": "Chapter 5. Replication",
+      "locator": "PDF 第 183–187 页（印刷页 161–165）",
+      "status": "candidate",
+      "summary": "复制滞后"
+    },
+    {
+      "id": "e-dd-concept-06",
+      "source_id": "dd",
+      "chapter": "Chapter 6. Partitioning",
+      "locator": "PDF 第 223–227 页（印刷页 201–205）",
+      "status": "candidate",
+      "summary": "分区键与热点"
+    },
+    {
+      "id": "e-dd-concept-07",
+      "source_id": "dd",
+      "chapter": "Chapter 7. Transactions",
+      "locator": "PDF 第 255–258 页（印刷页 233–236）",
+      "status": "candidate",
+      "summary": "隔离级别与异常"
+    },
+    {
+      "id": "e-dd-concept-08",
+      "source_id": "dd",
+      "chapter": "Chapter 8. The Trouble with Distributed Systems",
+      "locator": "PDF 第 299–303 页（印刷页 277–281）",
+      "status": "candidate",
+      "summary": "网络中的部分故障"
+    },
+    {
+      "id": "e-dd-concept-09",
+      "source_id": "dd",
+      "chapter": "Chapter 9. Consistency and Consensus",
+      "locator": "PDF 第 346–350 页（印刷页 324–328）",
+      "status": "candidate",
+      "summary": "线性一致性"
+    },
+    {
+      "id": "e-dd-concept-10",
+      "source_id": "dd",
+      "chapter": "Chapter 10. Batch Processing",
+      "locator": "PDF 第 419–423 页（印刷页 397–401）",
+      "status": "candidate",
+      "summary": "批处理的分组阶段"
+    },
+    {
+      "id": "e-dd-concept-11",
+      "source_id": "dd",
+      "chapter": "Chapter 11. Stream Processing",
+      "locator": "PDF 第 486–489 页（印刷页 464–467）",
+      "status": "candidate",
+      "summary": "流处理结果的去向"
+    },
+    {
+      "id": "e-dd-concept-12",
+      "source_id": "dd",
+      "chapter": "Chapter 12. The Future of Data Systems",
+      "locator": "PDF 第 512–515 页（印刷页 490–493）",
+      "status": "candidate",
+      "summary": "数据集成中的多份表示"
+    },
+    {
+      "id": "e-sr-concept-01",
+      "source_id": "sr",
+      "chapter": "Chapter 1. The Intersection of Security and Reliability",
+      "locator": "PDF 第 40–42 页（印刷页 4–6）",
+      "status": "candidate",
+      "summary": "故障状态下的安全与可用性"
+    },
+    {
+      "id": "e-sr-concept-02",
+      "source_id": "sr",
+      "chapter": "Chapter 2. Understanding Adversaries",
+      "locator": "PDF 第 68–70 页（印刷页 32–34）",
+      "status": "candidate",
+      "summary": "以风险排列防御优先级"
+    },
+    {
+      "id": "e-sr-concept-03",
+      "source_id": "sr",
+      "chapter": "Chapter 3. Case Study: Safe Proxies",
+      "locator": "PDF 第 73–77 页（印刷页 37–41）",
+      "status": "candidate",
+      "summary": "受控运维代理"
+    },
+    {
+      "id": "e-sr-concept-04",
+      "source_id": "sr",
+      "chapter": "Chapter 4. Design Tradeoffs",
+      "locator": "PDF 第 85–89 页（印刷页 49–53）",
+      "status": "candidate",
+      "summary": "需求之间的设计权衡"
+    },
+    {
+      "id": "e-sr-concept-05",
+      "source_id": "sr",
+      "chapter": "Chapter 5. Design for Least Privilege",
+      "locator": "PDF 第 98–104 页（印刷页 62–68）",
+      "status": "candidate",
+      "summary": "最小权限"
+    },
+    {
+      "id": "e-sr-concept-06",
+      "source_id": "sr",
+      "chapter": "Chapter 6. Design for Understandability",
+      "locator": "PDF 第 130–134 页（印刷页 94–98）",
+      "status": "candidate",
+      "summary": "可理解的系统"
+    },
+    {
+      "id": "e-sr-concept-07",
+      "source_id": "sr",
+      "chapter": "Chapter 7. Design for a Changing Landscape",
+      "locator": "PDF 第 158–160 页（印刷页 122–124）",
+      "status": "candidate",
+      "summary": "可控制的变更"
+    },
+    {
+      "id": "e-sr-concept-08",
+      "source_id": "sr",
+      "chapter": "Chapter 8. Design for Resilience",
+      "locator": "PDF 第 195–198 页（印刷页 159–162）",
+      "status": "candidate",
+      "summary": "限制故障影响范围"
+    },
+    {
+      "id": "e-sr-concept-09",
+      "source_id": "sr",
+      "chapter": "Chapter 9. Design for Recovery",
+      "locator": "PDF 第 219–224 页（印刷页 183–188）",
+      "status": "candidate",
+      "summary": "把恢复能力纳入设计"
+    },
+    {
+      "id": "e-sr-concept-10",
+      "source_id": "sr",
+      "chapter": "Chapter 10. Mitigating Denial-of-Service Attacks",
+      "locator": "PDF 第 256–259 页（印刷页 220–223）",
+      "status": "candidate",
+      "summary": "过载防护"
+    },
+    {
+      "id": "e-sr-concept-11",
+      "source_id": "sr",
+      "chapter": "Chapter 11. Case Study: Designing, Implementing, and Maintaining a Publicly Trusted CA",
+      "locator": "PDF 第 272–276 页（印刷页 236–240）",
+      "status": "candidate",
+      "summary": "证书签发的分层职责"
+    },
+    {
+      "id": "e-sr-concept-12",
+      "source_id": "sr",
+      "chapter": "Chapter 12. Writing Code",
+      "locator": "PDF 第 299–303 页（印刷页 263–267）",
+      "status": "candidate",
+      "summary": "安全且可靠的默认行为"
+    },
+    {
+      "id": "e-sr-concept-13",
+      "source_id": "sr",
+      "chapter": "Chapter 13. Testing Code",
+      "locator": "PDF 第 308–312 页（印刷页 272–276）",
+      "status": "candidate",
+      "summary": "分层测试"
+    },
+    {
+      "id": "e-sr-concept-14",
+      "source_id": "sr",
+      "chapter": "Chapter 14. Deploying Code",
+      "locator": "PDF 第 343–347 页（印刷页 307–311）",
+      "status": "candidate",
+      "summary": "发布链路控制"
+    },
+    {
+      "id": "e-sr-concept-15",
+      "source_id": "sr",
+      "chapter": "Chapter 15. Investigating Systems",
+      "locator": "PDF 第 387–391 页（印刷页 351–355）",
+      "status": "candidate",
+      "summary": "调查所需日志"
+    },
+    {
+      "id": "e-sr-concept-16",
+      "source_id": "sr",
+      "chapter": "Chapter 16. Disaster Planning",
+      "locator": "PDF 第 409–414 页（印刷页 373–378）",
+      "status": "candidate",
+      "summary": "灾难响应预置与演练"
+    },
+    {
+      "id": "e-sr-concept-17",
+      "source_id": "sr",
+      "chapter": "Chapter 17. Crisis Management",
+      "locator": "PDF 第 427–433 页（印刷页 391–397）",
+      "status": "candidate",
+      "summary": "事件指挥与分工"
+    },
+    {
+      "id": "e-sr-concept-18",
+      "source_id": "sr",
+      "chapter": "Chapter 18. Recovery and Aftermath",
+      "locator": "PDF 第 465–471 页（印刷页 429–435）",
+      "status": "candidate",
+      "summary": "分阶段恢复"
+    },
+    {
+      "id": "e-sr-concept-19",
+      "source_id": "sr",
+      "chapter": "Chapter 19. Case Study: Chrome Security Team",
+      "locator": "PDF 第 484–488 页（印刷页 448–452）",
+      "status": "candidate",
+      "summary": "安全团队的领域责任"
+    },
+    {
+      "id": "e-sr-concept-20",
+      "source_id": "sr",
+      "chapter": "Chapter 20. Understanding Roles and Responsibilities",
+      "locator": "PDF 第 492–496 页（印刷页 456–460）",
+      "status": "candidate",
+      "summary": "贯穿生命周期的责任"
+    },
+    {
+      "id": "e-sr-concept-21",
+      "source_id": "sr",
+      "chapter": "Chapter 21. Building a Culture of Security and Reliability",
+      "locator": "PDF 第 519–523 页（印刷页 483–487）",
+      "status": "candidate",
+      "summary": "用复盘调整激励"
+    },
+    {
+      "id": "e-pe-rule-01",
+      "source_id": "pe",
+      "chapter": "Chapter 1. The Five Principles of Prompting",
+      "locator": "PDF 第 40–43 页（印刷页 20–23）",
+      "status": "candidate",
+      "summary": "复用提示前建立质量基线"
+    },
+    {
+      "id": "e-pe-rule-02",
+      "source_id": "pe",
+      "chapter": "Chapter 3. Standard Practices for Text Generation with ChatGPT",
+      "locator": "PDF 第 84–89 页（印刷页 64–69）",
+      "status": "candidate",
+      "summary": "结构化输出先过解析与校验"
+    },
+    {
+      "id": "e-pe-rule-03",
+      "source_id": "pe",
+      "chapter": "Chapter 1. The Five Principles of Prompting",
+      "locator": "PDF 第 52–54 页（印刷页 32–34）",
+      "status": "candidate",
+      "summary": "拆分相互依赖的生成任务"
+    },
+    {
+      "id": "e-pe-rule-04",
+      "source_id": "pe",
+      "chapter": "Chapter 5. Vector Databases with FAISS and Pinecone",
+      "locator": "PDF 第 208–209 页（印刷页 188–189）",
+      "status": "candidate",
+      "summary": "为大型语料建立按需检索"
+    },
+    {
+      "id": "e-al-rule-01",
+      "source_id": "al",
+      "chapter": "第1章 基础",
+      "locator": "PDF 第 175–177 页（印刷页 136–138）",
+      "status": "candidate",
+      "summary": "并查集处理新增连接"
+    },
+    {
+      "id": "e-al-rule-02",
+      "source_id": "al",
+      "chapter": "第2章 排序",
+      "locator": "PDF 第 209–211 页（印刷页 170–172）",
+      "status": "candidate",
+      "summary": "内存允许时选用数组归并排序"
+    },
+    {
+      "id": "e-al-rule-03",
+      "source_id": "al",
+      "chapter": "第4章 图",
+      "locator": "PDF 第 451–453 页（印刷页 412–414）",
+      "status": "candidate",
+      "summary": "按图结构和边权选择最短路算法"
+    },
+    {
+      "id": "e-dd-rule-01",
+      "source_id": "dd",
+      "chapter": "Chapter 5. Replication",
+      "locator": "PDF 第 183–187 页（印刷页 161–165）",
+      "status": "candidate",
+      "summary": "为会话明确副本读保证"
+    },
+    {
+      "id": "e-dd-rule-02",
+      "source_id": "dd",
+      "chapter": "Chapter 8. The Trouble with Distributed Systems",
+      "locator": "PDF 第 299–303 页（印刷页 277–281）",
+      "status": "candidate",
+      "summary": "超时视为结果未知"
+    },
+    {
+      "id": "e-dd-rule-03",
+      "source_id": "dd",
+      "chapter": "Chapter 7. Transactions",
+      "locator": "PDF 第 255–273 页（印刷页 233–251）",
+      "status": "candidate",
+      "summary": "用并发历史检查隔离"
+    },
+    {
+      "id": "e-sr-rule-01",
+      "source_id": "sr",
+      "chapter": "Chapter 5. Design for Least Privilege",
+      "locator": "PDF 第 98–104 页（印刷页 62–68）",
+      "status": "candidate",
+      "summary": "按任务授予最小权限"
+    },
+    {
+      "id": "e-sr-rule-02",
+      "source_id": "sr",
+      "chapter": "Chapter 8. Design for Resilience",
+      "locator": "PDF 第 186–198 页（印刷页 150–162）",
+      "status": "candidate",
+      "summary": "降级保留安全检查"
+    },
+    {
+      "id": "e-sr-rule-03",
+      "source_id": "sr",
+      "chapter": "Chapter 16. Disaster Planning",
+      "locator": "PDF 第 409–414 页（印刷页 373–378）",
+      "status": "candidate",
+      "summary": "演练恢复的完整依赖链"
+    },
+    {
+      "id": "e-al-formula-01",
+      "source_id": "al",
+      "chapter": "第2章 排序",
+      "locator": "PDF 第 209 页（印刷页 170）",
+      "status": "candidate",
+      "summary": "数组归并排序的渐近成本"
+    },
+    {
+      "id": "e-al-formula-02",
+      "source_id": "al",
+      "chapter": "第4章 图",
+      "locator": "PDF 第 451 页（印刷页 412）",
+      "status": "candidate",
+      "summary": "路径总权重"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pe-concept-01",
+      "type": "concept",
+      "title": "提示的三项输入约定",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-01"
+      ]
+    },
+    {
+      "id": "pe-concept-02",
+      "type": "concept",
+      "title": "文本生成模型",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-02"
+      ]
+    },
+    {
+      "id": "pe-concept-03",
+      "type": "concept",
+      "title": "结构化文本输出",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-03"
+      ]
+    },
+    {
+      "id": "pe-concept-04",
+      "type": "concept",
+      "title": "模板与解析器",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-04"
+      ]
+    },
+    {
+      "id": "pe-concept-05",
+      "type": "concept",
+      "title": "检索增强生成",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-05"
+      ]
+    },
+    {
+      "id": "pe-concept-06",
+      "type": "concept",
+      "title": "代理的短期与长期记忆",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-06"
+      ]
+    },
+    {
+      "id": "pe-concept-07",
+      "type": "concept",
+      "title": "图像生成模型选型",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-07"
+      ]
+    },
+    {
+      "id": "pe-concept-08",
+      "type": "concept",
+      "title": "为生成图像指定媒介",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-08"
+      ]
+    },
+    {
+      "id": "pe-concept-09",
+      "type": "concept",
+      "title": "图像空间约束",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-09"
+      ]
+    },
+    {
+      "id": "pe-concept-10",
+      "type": "concept",
+      "title": "分阶段生成文章",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-10"
+      ]
+    },
+    {
+      "id": "al-concept-01",
+      "type": "concept",
+      "title": "动态连通性",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-01"
+      ]
+    },
+    {
+      "id": "al-concept-02",
+      "type": "concept",
+      "title": "数组归并排序",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-02"
+      ]
+    },
+    {
+      "id": "al-concept-03",
+      "type": "concept",
+      "title": "平衡查找树",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-03"
+      ]
+    },
+    {
+      "id": "al-concept-04",
+      "type": "concept",
+      "title": "加权有向图的路径代价",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-04"
+      ]
+    },
+    {
+      "id": "al-concept-05",
+      "type": "concept",
+      "title": "字符串键的前缀查找",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-05"
+      ]
+    },
+    {
+      "id": "al-concept-06",
+      "type": "concept",
+      "title": "通过归约复用算法",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-06"
+      ]
+    },
+    {
+      "id": "dd-concept-01",
+      "type": "concept",
+      "title": "负载与性能",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-01"
+      ]
+    },
+    {
+      "id": "dd-concept-02",
+      "type": "concept",
+      "title": "数据模型和访问形态",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-02"
+      ]
+    },
+    {
+      "id": "dd-concept-03",
+      "type": "concept",
+      "title": "日志式存储与索引",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-03"
+      ]
+    },
+    {
+      "id": "dd-concept-04",
+      "type": "concept",
+      "title": "编码演进",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-04"
+      ]
+    },
+    {
+      "id": "dd-concept-05",
+      "type": "concept",
+      "title": "复制滞后",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-05"
+      ]
+    },
+    {
+      "id": "dd-concept-06",
+      "type": "concept",
+      "title": "分区键与热点",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-06"
+      ]
+    },
+    {
+      "id": "dd-concept-07",
+      "type": "concept",
+      "title": "隔离级别与异常",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-07"
+      ]
+    },
+    {
+      "id": "dd-concept-08",
+      "type": "concept",
+      "title": "网络中的部分故障",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-08"
+      ]
+    },
+    {
+      "id": "dd-concept-09",
+      "type": "concept",
+      "title": "线性一致性",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-09"
+      ]
+    },
+    {
+      "id": "dd-concept-10",
+      "type": "concept",
+      "title": "批处理的分组阶段",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-10"
+      ]
+    },
+    {
+      "id": "dd-concept-11",
+      "type": "concept",
+      "title": "流处理结果的去向",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-11"
+      ]
+    },
+    {
+      "id": "dd-concept-12",
+      "type": "concept",
+      "title": "数据集成中的多份表示",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-12"
+      ]
+    },
+    {
+      "id": "sr-concept-01",
+      "type": "concept",
+      "title": "故障状态下的安全与可用性",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-01"
+      ]
+    },
+    {
+      "id": "sr-concept-02",
+      "type": "concept",
+      "title": "以风险排列防御优先级",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-02"
+      ]
+    },
+    {
+      "id": "sr-concept-03",
+      "type": "concept",
+      "title": "受控运维代理",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-03"
+      ]
+    },
+    {
+      "id": "sr-concept-04",
+      "type": "concept",
+      "title": "需求之间的设计权衡",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-04"
+      ]
+    },
+    {
+      "id": "sr-concept-05",
+      "type": "concept",
+      "title": "最小权限",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-05"
+      ]
+    },
+    {
+      "id": "sr-concept-06",
+      "type": "concept",
+      "title": "可理解的系统",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-06"
+      ]
+    },
+    {
+      "id": "sr-concept-07",
+      "type": "concept",
+      "title": "可控制的变更",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-07"
+      ]
+    },
+    {
+      "id": "sr-concept-08",
+      "type": "concept",
+      "title": "限制故障影响范围",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-08"
+      ]
+    },
+    {
+      "id": "sr-concept-09",
+      "type": "concept",
+      "title": "把恢复能力纳入设计",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-09"
+      ]
+    },
+    {
+      "id": "sr-concept-10",
+      "type": "concept",
+      "title": "过载防护",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-10"
+      ]
+    },
+    {
+      "id": "sr-concept-11",
+      "type": "concept",
+      "title": "证书签发的分层职责",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-11"
+      ]
+    },
+    {
+      "id": "sr-concept-12",
+      "type": "concept",
+      "title": "安全且可靠的默认行为",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-12"
+      ]
+    },
+    {
+      "id": "sr-concept-13",
+      "type": "concept",
+      "title": "分层测试",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-13"
+      ]
+    },
+    {
+      "id": "sr-concept-14",
+      "type": "concept",
+      "title": "发布链路控制",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-14"
+      ]
+    },
+    {
+      "id": "sr-concept-15",
+      "type": "concept",
+      "title": "调查所需日志",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-15"
+      ]
+    },
+    {
+      "id": "sr-concept-16",
+      "type": "concept",
+      "title": "灾难响应预置与演练",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-16"
+      ]
+    },
+    {
+      "id": "sr-concept-17",
+      "type": "concept",
+      "title": "事件指挥与分工",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-17"
+      ]
+    },
+    {
+      "id": "sr-concept-18",
+      "type": "concept",
+      "title": "分阶段恢复",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-18"
+      ]
+    },
+    {
+      "id": "sr-concept-19",
+      "type": "concept",
+      "title": "安全团队的领域责任",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-19"
+      ]
+    },
+    {
+      "id": "sr-concept-20",
+      "type": "concept",
+      "title": "贯穿生命周期的责任",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-20"
+      ]
+    },
+    {
+      "id": "sr-concept-21",
+      "type": "concept",
+      "title": "用复盘调整激励",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-21"
+      ]
+    },
+    {
+      "id": "pe-rule-01",
+      "type": "rule",
+      "title": "复用提示前建立质量基线",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-rule-01"
+      ]
+    },
+    {
+      "id": "pe-rule-02",
+      "type": "rule",
+      "title": "结构化输出先过解析与校验",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-rule-02"
+      ]
+    },
+    {
+      "id": "pe-rule-03",
+      "type": "rule",
+      "title": "拆分相互依赖的生成任务",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-rule-03"
+      ]
+    },
+    {
+      "id": "pe-rule-04",
+      "type": "rule",
+      "title": "为大型语料建立按需检索",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-rule-04"
+      ]
+    },
+    {
+      "id": "al-rule-01",
+      "type": "rule",
+      "title": "并查集处理新增连接",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-rule-01"
+      ]
+    },
+    {
+      "id": "al-rule-02",
+      "type": "rule",
+      "title": "内存允许时选用数组归并排序",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-rule-02"
+      ]
+    },
+    {
+      "id": "al-rule-03",
+      "type": "rule",
+      "title": "按图结构和边权选择最短路算法",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-rule-03"
+      ]
+    },
+    {
+      "id": "dd-rule-01",
+      "type": "rule",
+      "title": "为会话明确副本读保证",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-rule-01"
+      ]
+    },
+    {
+      "id": "dd-rule-02",
+      "type": "rule",
+      "title": "超时视为结果未知",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-rule-02"
+      ]
+    },
+    {
+      "id": "dd-rule-03",
+      "type": "rule",
+      "title": "用并发历史检查隔离",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-rule-03"
+      ]
+    },
+    {
+      "id": "sr-rule-01",
+      "type": "rule",
+      "title": "按任务授予最小权限",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-rule-01"
+      ]
+    },
+    {
+      "id": "sr-rule-02",
+      "type": "rule",
+      "title": "降级保留安全检查",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-rule-02"
+      ]
+    },
+    {
+      "id": "sr-rule-03",
+      "type": "rule",
+      "title": "演练恢复的完整依赖链",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-rule-03"
+      ]
+    },
+    {
+      "id": "al-formula-01",
+      "type": "formula",
+      "title": "数组归并排序的渐近成本",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-formula-01"
+      ]
+    },
+    {
+      "id": "al-formula-02",
+      "type": "formula",
+      "title": "路径总权重",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-formula-02"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-01",
+      "type": "related_to",
+      "scope": "提示变化与质量对照",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-01",
+        "e-pe-rule-01"
+      ],
+      "from": "pe-concept-01",
+      "to": "pe-rule-01"
+    },
+    {
+      "id": "edge-02",
+      "type": "applies_to",
+      "scope": "上下文受限的知识问答",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-concept-05",
+        "e-pe-rule-04"
+      ],
+      "from": "pe-concept-05",
+      "to": "pe-rule-04"
+    },
+    {
+      "id": "edge-03",
+      "type": "related_to",
+      "scope": "数组实现的归并成本",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-02",
+        "e-al-formula-01"
+      ],
+      "from": "al-concept-02",
+      "to": "al-formula-01"
+    },
+    {
+      "id": "edge-04",
+      "type": "related_to",
+      "scope": "路径代价与算法适用条件",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-formula-02",
+        "e-al-rule-03"
+      ],
+      "from": "al-formula-02",
+      "to": "al-rule-03"
+    },
+    {
+      "id": "edge-05",
+      "type": "applies_to",
+      "scope": "异步副本的会话一致性",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-05",
+        "e-dd-rule-01"
+      ],
+      "from": "dd-concept-05",
+      "to": "dd-rule-01"
+    },
+    {
+      "id": "edge-06",
+      "type": "related_to",
+      "scope": "网络请求结果未知",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-08",
+        "e-dd-rule-02"
+      ],
+      "from": "dd-concept-08",
+      "to": "dd-rule-02"
+    },
+    {
+      "id": "edge-07",
+      "type": "applies_to",
+      "scope": "日常授权审查",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-05",
+        "e-sr-rule-01"
+      ],
+      "from": "sr-concept-05",
+      "to": "sr-rule-01"
+    },
+    {
+      "id": "edge-08",
+      "type": "related_to",
+      "scope": "安全约束下的受控降级",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-sr-concept-08",
+        "e-sr-rule-02"
+      ],
+      "from": "sr-concept-08",
+      "to": "sr-rule-02"
+    },
+    {
+      "id": "edge-09",
+      "type": "related_to",
+      "scope": "用于内部问答时，检索需遵守资料访问范围",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-pe-rule-04",
+        "e-sr-rule-01"
+      ],
+      "from": "pe-rule-04",
+      "to": "sr-rule-01"
+    },
+    {
+      "id": "edge-10",
+      "type": "related_to",
+      "scope": "在依赖超时中验证重试行为与降级方式",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-rule-02",
+        "e-sr-rule-02"
+      ],
+      "from": "dd-rule-02",
+      "to": "sr-rule-02"
+    },
+    {
+      "id": "edge-11",
+      "type": "related_to",
+      "scope": "演练隔离环境中的部分失败",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-dd-concept-08",
+        "e-sr-rule-03"
+      ],
+      "from": "dd-concept-08",
+      "to": "sr-rule-03"
+    },
+    {
+      "id": "edge-12",
+      "type": "related_to",
+      "scope": "区分内存中的查找结构与持久化索引的工作负载",
+      "status": "candidate",
+      "evidence_ids": [
+        "e-al-concept-03",
+        "e-dd-concept-03"
+      ],
+      "from": "al-concept-03",
+      "to": "dd-concept-03"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "id": "pe",
+      "title": "Prompt Engineering for Generative AI",
+      "edition": "2024 年英文第 1 版",
+      "locator": "Prompt Engineering for Generative AI Future-Proof Inputs for Reliable Al Outputs (James Phoenix, Mike Taylor) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "f07e661830c02128d6545038e326fe388975f6d3f6f9ffd5d2572f5cb0941202",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 423
+    },
+    {
+      "id": "al",
+      "title": "算法",
+      "edition": "第 4 版，谢路云译",
+      "locator": "算法.第4版.pdf",
+      "sha256": "dca9abf55b37cd4dca4ae393860b5dbb9aed89a5c2dc3eefa1ab2eff5a73f2d2",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 678
+    },
+    {
+      "id": "dd",
+      "title": "Designing Data-Intensive Applications",
+      "edition": "2017 年英文第 1 版",
+      "locator": "Designing Data-Intensive Applications The Big Ideas Behind Reliable, Scalable, and Maintainable Systems (Martin Kleppmann) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "3480da3ae9a353067c574924e296bee55b63adfb4af43cbb852a98fdd91e0394",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 613
+    },
+    {
+      "id": "sr",
+      "title": "Building Secure and Reliable Systems",
+      "edition": "2020 年英文第 1 版",
+      "locator": "Building Secure and Reliable Systems Best Practices for Designing, Implementing, and Maintaining Systems (Heather Adkins, Betsy Beyer etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "sha256": "644270d705c3cb66550a941f051e4f60a2360100b1456f7588f86a171d63ac3d",
+      "access": "用户提供的本地可读 PDF",
+      "rights": "保留原著著作权。交付原创释义与定位信息。",
+      "pdf_pages": 557
+    }
+  ]
+}

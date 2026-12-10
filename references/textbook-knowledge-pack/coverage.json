@@ -1,0 +1,747 @@
+{
+  "sections": [
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 1. The Five Principles of Prompting",
+      "locator": "PDF 第 21–60 页（印刷页 1–40）",
+      "pdf_start": 21,
+      "pdf_end": 60,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-01",
+        "pe-rule-01",
+        "pe-rule-03"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 2. Introduction to Large Language Models for Text Generation",
+      "locator": "PDF 第 61–76 页（印刷页 41–56）",
+      "pdf_start": 61,
+      "pdf_end": 76,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-02"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 3. Standard Practices for Text Generation with ChatGPT",
+      "locator": "PDF 第 77–144 页（印刷页 57–124）",
+      "pdf_start": 77,
+      "pdf_end": 144,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-03",
+        "pe-rule-02"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 4. Advanced Techniques for Text Generation with LangChain",
+      "locator": "PDF 第 145–204 页（印刷页 125–184）",
+      "pdf_start": 145,
+      "pdf_end": 204,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-04"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 5. Vector Databases with FAISS and Pinecone",
+      "locator": "PDF 第 205–242 页（印刷页 185–222）",
+      "pdf_start": 205,
+      "pdf_end": 242,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-05",
+        "pe-rule-04"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 6. Autonomous Agents with Memory and Tools",
+      "locator": "PDF 第 243–286 页（印刷页 223–266）",
+      "pdf_start": 243,
+      "pdf_end": 286,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-06"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 7. Introduction to Diffusion Models for Image Generation",
+      "locator": "PDF 第 287–302 页（印刷页 267–282）",
+      "pdf_start": 287,
+      "pdf_end": 302,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-07"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 8. Standard Practices for Image Generation with Midjourney",
+      "locator": "PDF 第 303–338 页（印刷页 283–318）",
+      "pdf_start": 303,
+      "pdf_end": 338,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-08"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 9. Advanced Techniques for Image Generation with Stable Diffusion",
+      "locator": "PDF 第 339–386 页（印刷页 319–366）",
+      "pdf_start": 339,
+      "pdf_end": 386,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-09"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "Chapter 10. Building AI-Powered Applications",
+      "locator": "PDF 第 387–412 页（印刷页 367–392）",
+      "pdf_start": 387,
+      "pdf_end": 412,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "pe-concept-10"
+      ]
+    },
+    {
+      "source_id": "pe",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 1–20 页（印刷页 Cover–xviii）",
+      "pdf_start": 1,
+      "pdf_end": 20,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "pe",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 413–423 页（印刷页 393–403）",
+      "pdf_start": 413,
+      "pdf_end": 423,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "al",
+      "chapter": "第1章 基础",
+      "locator": "PDF 第 40–190 页（印刷页 1–151）",
+      "pdf_start": 40,
+      "pdf_end": 190,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "al-concept-01",
+        "al-rule-01"
+      ]
+    },
+    {
+      "source_id": "al",
+      "chapter": "第2章 排序",
+      "locator": "PDF 第 191–265 页（印刷页 152–226）",
+      "pdf_start": 191,
+      "pdf_end": 265,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "al-concept-02",
+        "al-rule-02",
+        "al-formula-01"
+      ]
+    },
+    {
+      "source_id": "al",
+      "chapter": "第3章 查找",
+      "locator": "PDF 第 266–367 页（印刷页 227–328）",
+      "pdf_start": 266,
+      "pdf_end": 367,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "al-concept-03"
+      ]
+    },
+    {
+      "source_id": "al",
+      "chapter": "第4章 图",
+      "locator": "PDF 第 368–489 页（印刷页 329–450）",
+      "pdf_start": 368,
+      "pdf_end": 489,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "al-concept-04",
+        "al-rule-03",
+        "al-formula-02"
+      ]
+    },
+    {
+      "source_id": "al",
+      "chapter": "第5章 字符串",
+      "locator": "PDF 第 490–596 页（印刷页 451–557）",
+      "pdf_start": 490,
+      "pdf_end": 596,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "al-concept-05"
+      ]
+    },
+    {
+      "source_id": "al",
+      "chapter": "第6章 背景",
+      "locator": "PDF 第 597–649 页（印刷页 558–610）",
+      "pdf_start": 597,
+      "pdf_end": 649,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "al-concept-06"
+      ]
+    },
+    {
+      "source_id": "al",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 1–39 页（印刷页 i–xxxix）",
+      "pdf_start": 1,
+      "pdf_end": 39,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "al",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 650–678 页（印刷页 611–639）",
+      "pdf_start": 650,
+      "pdf_end": 678,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 1. Reliable, Scalable, and Maintainable Applications",
+      "locator": "PDF 第 25–48 页（印刷页 3–26）",
+      "pdf_start": 25,
+      "pdf_end": 48,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-01"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 2. Data Models and Query Languages",
+      "locator": "PDF 第 49–90 页（印刷页 27–68）",
+      "pdf_start": 49,
+      "pdf_end": 90,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-02"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 3. Storage and Retrieval",
+      "locator": "PDF 第 91–132 页（印刷页 69–110）",
+      "pdf_start": 91,
+      "pdf_end": 132,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-03"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 4. Encoding and Evolution",
+      "locator": "PDF 第 133–166 页（印刷页 111–144）",
+      "pdf_start": 133,
+      "pdf_end": 166,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-04"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 5. Replication",
+      "locator": "PDF 第 173–220 页（印刷页 151–198）",
+      "pdf_start": 173,
+      "pdf_end": 220,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-05",
+        "dd-rule-01"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 6. Partitioning",
+      "locator": "PDF 第 221–242 页（印刷页 199–220）",
+      "pdf_start": 221,
+      "pdf_end": 242,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-06"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 7. Transactions",
+      "locator": "PDF 第 243–294 页（印刷页 221–272）",
+      "pdf_start": 243,
+      "pdf_end": 294,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-07",
+        "dd-rule-03"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 8. The Trouble with Distributed Systems",
+      "locator": "PDF 第 295–342 页（印刷页 273–320）",
+      "pdf_start": 295,
+      "pdf_end": 342,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-08",
+        "dd-rule-02"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 9. Consistency and Consensus",
+      "locator": "PDF 第 343–406 页（印刷页 321–384）",
+      "pdf_start": 343,
+      "pdf_end": 406,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-09"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 10. Batch Processing",
+      "locator": "PDF 第 411–460 页（印刷页 389–438）",
+      "pdf_start": 411,
+      "pdf_end": 460,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-10"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 11. Stream Processing",
+      "locator": "PDF 第 461–510 页（印刷页 439–488）",
+      "pdf_start": 461,
+      "pdf_end": 510,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-11"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "Chapter 12. The Future of Data Systems",
+      "locator": "PDF 第 511–574 页（印刷页 489–552）",
+      "pdf_start": 511,
+      "pdf_end": 574,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "dd-concept-12"
+      ]
+    },
+    {
+      "source_id": "dd",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 1–24 页（印刷页 Cover–2）",
+      "pdf_start": 1,
+      "pdf_end": 24,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "dd",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 167–172 页（印刷页 145–150）",
+      "pdf_start": 167,
+      "pdf_end": 172,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "dd",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 407–410 页（印刷页 385–388）",
+      "pdf_start": 407,
+      "pdf_end": 410,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "dd",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 575–613 页（印刷页 553–591）",
+      "pdf_start": 575,
+      "pdf_end": 613,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 1. The Intersection of Security and Reliability",
+      "locator": "PDF 第 39–50 页（印刷页 3–14）",
+      "pdf_start": 39,
+      "pdf_end": 50,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-01"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 2. Understanding Adversaries",
+      "locator": "PDF 第 51–70 页（印刷页 15–34）",
+      "pdf_start": 51,
+      "pdf_end": 70,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-02"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 3. Case Study: Safe Proxies",
+      "locator": "PDF 第 73–78 页（印刷页 37–42）",
+      "pdf_start": 73,
+      "pdf_end": 78,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-03"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 4. Design Tradeoffs",
+      "locator": "PDF 第 79–96 页（印刷页 43–60）",
+      "pdf_start": 79,
+      "pdf_end": 96,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-04"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 5. Design for Least Privilege",
+      "locator": "PDF 第 97–124 页（印刷页 61–88）",
+      "pdf_start": 97,
+      "pdf_end": 124,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-05",
+        "sr-rule-01"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 6. Design for Understandability",
+      "locator": "PDF 第 125–156 页（印刷页 89–120）",
+      "pdf_start": 125,
+      "pdf_end": 156,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-06"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 7. Design for a Changing Landscape",
+      "locator": "PDF 第 157–178 页（印刷页 121–142）",
+      "pdf_start": 157,
+      "pdf_end": 178,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-07"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 8. Design for Resilience",
+      "locator": "PDF 第 179–218 页（印刷页 143–182）",
+      "pdf_start": 179,
+      "pdf_end": 218,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-08",
+        "sr-rule-02"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 9. Design for Recovery",
+      "locator": "PDF 第 219–252 页（印刷页 183–216）",
+      "pdf_start": 219,
+      "pdf_end": 252,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-09"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 10. Mitigating Denial-of-Service Attacks",
+      "locator": "PDF 第 253–266 页（印刷页 217–230）",
+      "pdf_start": 253,
+      "pdf_end": 266,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-10"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 11. Case Study: Designing, Implementing, and Maintaining a Publicly Trusted CA",
+      "locator": "PDF 第 269–278 页（印刷页 233–242）",
+      "pdf_start": 269,
+      "pdf_end": 278,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-11"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 12. Writing Code",
+      "locator": "PDF 第 279–306 页（印刷页 243–270）",
+      "pdf_start": 279,
+      "pdf_end": 306,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-12"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 13. Testing Code",
+      "locator": "PDF 第 307–338 页（印刷页 271–302）",
+      "pdf_start": 307,
+      "pdf_end": 338,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-13"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 14. Deploying Code",
+      "locator": "PDF 第 339–368 页（印刷页 303–332）",
+      "pdf_start": 339,
+      "pdf_end": 368,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-14"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 15. Investigating Systems",
+      "locator": "PDF 第 369–396 页（印刷页 333–360）",
+      "pdf_start": 369,
+      "pdf_end": 396,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-15"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 16. Disaster Planning",
+      "locator": "PDF 第 399–422 页（印刷页 363–386）",
+      "pdf_start": 399,
+      "pdf_end": 422,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-16",
+        "sr-rule-03"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 17. Crisis Management",
+      "locator": "PDF 第 423–452 页（印刷页 387–416）",
+      "pdf_start": 423,
+      "pdf_end": 452,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-17"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 18. Recovery and Aftermath",
+      "locator": "PDF 第 453–478 页（印刷页 417–442）",
+      "pdf_start": 453,
+      "pdf_end": 478,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-18"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 19. Case Study: Chrome Security Team",
+      "locator": "PDF 第 481–490 页（印刷页 445–454）",
+      "pdf_start": 481,
+      "pdf_end": 490,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-19"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 20. Understanding Roles and Responsibilities",
+      "locator": "PDF 第 491–506 页（印刷页 455–470）",
+      "pdf_start": 491,
+      "pdf_end": 506,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-20"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "Chapter 21. Building a Culture of Security and Reliability",
+      "locator": "PDF 第 507–532 页（印刷页 471–496）",
+      "pdf_start": 507,
+      "pdf_end": 532,
+      "status": "partial",
+      "notes": "已提取并选读证据页。章内其他内容未逐页做语义复核。",
+      "card_ids": [
+        "sr-concept-21"
+      ]
+    },
+    {
+      "source_id": "sr",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 1–38 页（印刷页 Cover–2）",
+      "pdf_start": 1,
+      "pdf_end": 38,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "sr",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 71–72 页（印刷页 35–36）",
+      "pdf_start": 71,
+      "pdf_end": 72,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "sr",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 267–268 页（印刷页 231–232）",
+      "pdf_start": 267,
+      "pdf_end": 268,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "sr",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 397–398 页（印刷页 361–362）",
+      "pdf_start": 397,
+      "pdf_end": 398,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "sr",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 479–480 页（印刷页 443–444）",
+      "pdf_start": 479,
+      "pdf_end": 480,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    },
+    {
+      "source_id": "sr",
+      "chapter": "正文编章之外",
+      "locator": "PDF 第 533–557 页（印刷页 497–521）",
+      "pdf_start": 533,
+      "pdf_end": 557,
+      "status": "out_of_scope",
+      "notes": "目录、前言、分部页、章后材料或索引等，无卡片。",
+      "card_ids": []
+    }
+  ]
+}
