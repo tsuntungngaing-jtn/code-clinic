@@ -1,3 +1,9 @@
+# Code Clinic v0.2.0 — verification scope
+
+The v0.1.0 historical validation follows unchanged below. v0.2.0 adds 7 unittest cases (25 expected total, not an executed count), plus runtime knowledge CLI smoke coverage in the existing four OS/Python CI jobs. Check actual logs for the exact v0.2.0 commit. At authoring, tests and CI results are NOT_RUN; no external SDK, target project, field execution or independent review is claimed. New rule metadata checks do not establish target-system correctness. Official URLs were checked 2026-12-10; online docs may change.
+
+---
+
 # Code Clinic v0.1.0 — 实际验证
 
 - 环境：Python 3.13.5，SQLite 3.46.1，Linux 隔离容器。

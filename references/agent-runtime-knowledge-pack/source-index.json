@@ -1,0 +1,140 @@
+{
+  "version": "0.2.0",
+  "sources": [
+    {
+      "id": "G-IAM",
+      "provider": "Google Cloud",
+      "title": "Service account impersonation",
+      "url": "https://docs.cloud.google.com/iam/docs/service-account-impersonation",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "G-WIF",
+      "provider": "Google Cloud",
+      "title": "Workload Identity Federation",
+      "url": "https://docs.cloud.google.com/iam/docs/workload-identity-federation",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "G-ADK-C",
+      "provider": "Google",
+      "title": "ADK callbacks",
+      "url": "https://adk.dev/callbacks/types-of-callbacks/",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "G-ADK-S",
+      "provider": "Google",
+      "title": "ADK conversational context",
+      "url": "https://adk.dev/sessions/",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "O-GUARD",
+      "provider": "OpenAI",
+      "title": "Agents SDK guardrails",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "O-TRACE",
+      "provider": "OpenAI",
+      "title": "Agents SDK tracing",
+      "url": "https://openai.github.io/openai-agents-python/tracing/",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "O-CODEX",
+      "provider": "OpenAI",
+      "title": "Codex App Server",
+      "url": "https://developers.openai.com/codex/app-server/",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "A-HOOK",
+      "provider": "Anthropic",
+      "title": "Claude Code hooks",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "A-SUB",
+      "provider": "Anthropic",
+      "title": "Claude Code subagents",
+      "url": "https://code.claude.com/docs/en/sub-agents",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "A-PERM",
+      "provider": "Anthropic",
+      "title": "Claude Code permissions",
+      "url": "https://code.claude.com/docs/en/permissions",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "G-AIP155",
+      "provider": "Google",
+      "title": "AIP-155 Request identification",
+      "url": "https://google.aip.dev/155",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "G-AIP151",
+      "provider": "Google",
+      "title": "AIP-151 Long-running operations",
+      "url": "https://google.aip.dev/151",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "G-SRE",
+      "provider": "Google",
+      "title": "Addressing cascading failures",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "M-SID",
+      "provider": "Microsoft",
+      "title": "SERVICE_SID_INFO",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_sid_info",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    },
+    {
+      "id": "M-REC",
+      "provider": "Microsoft",
+      "title": "SERVICE_FAILURE_ACTIONSA",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_failure_actionsa",
+      "checked_on": "2026-12-10",
+      "kind": "official_documentation",
+      "version": "unversioned online documentation; verify target runtime version"
+    }
+  ]
+}

@@ -19,3 +19,7 @@
 引用格式示例：`[dd-rule-02, dd, PDF 299–303, support=inference, status=candidate]`（实际 support 以原卡片为准）。引用前通过脚本查实际字段；未复核原 PDF 的情况下，只说“知识包记录/候选规则”，不要说“教材已证明”。64条均为 candidate；原包49个主章为点读，非全章覆盖。原知识包的 22/23 测试是过去转换仓库的记录，不是此次技能包测试。原 PDF 只在原转换环境记录，未附带。
 
 本技能的八项方法、状态机/事务示例和脚本均为原创工程适配。使用实际外部工具时记录版本、来源和命令；不要把工具名、教材卡或知识图边视为已执行验证。
+
+## 官方工程参考路由（v0.2.0）
+
+Agent/授权/恢复/入口/独立审核问题使用 `agent-runtime-knowledge-pack/README.md` 与 `playbook.md`。运行 `python scripts/clinic_knowledge.py --runtime ARE01 ARE06`，或关键词查询。ARE 规则与教材 candidate 分库，来源引用仅为 REFERENCE_ONLY；不改变教材知识包。

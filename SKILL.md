@@ -1,10 +1,11 @@
 ---
 name: code-clinic
-description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with a source-indexed textbook knowledge pack.
+description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook and official agent-runtime engineering knowledge packs.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   language: "zh-CN, en"
   knowledge-status: "candidate"
+  runtime-knowledge-status: "engineering_adaptation / REFERENCE_ONLY"
 ---
 
 # Code Clinic | 代码与数据系统诊疗
@@ -61,6 +62,12 @@ metadata:
 - 原 PDF 未随包交付；需要原文复核时，要求取得对应版本/哈希的合法来源。原包验证报告并非本 Skill 的验证结果。
 - 工程方法、示例、脚本是 Code Clinic 的原创工程适配，不宣称由教材直接推出。
 
+## 官方 Agent Runtime Engineering 知识包（v0.2.0）
+
+遇到 Agent、无人值守、授权、入口、重启、跨版本、长任务或独立审核问题，必须先读 `references/agent-runtime-knowledge-pack/README.md` 与 `playbook.md`，按适用 ARE01–08 检索规则及来源，纳入现有 AUD/L 诊疗，不另建门禁。官方来源包括 Google IAM/ADK/AIP/SRE、OpenAI Agents SDK/Codex、Anthropic Claude Code、Microsoft 服务生命周期。规则为原创工程适配，非目标系统验证；具体 API 需复核实际版本。普通非 Agent 问题按需使用。
+
+审查须明确合法长期委托的真实生产者及消费者；缺少入口不等于 FIRST；稳定授权身份与短期运行实例分开核验；独立领域判断、资源授权、确定性事实分离；保留原操作 ID、状态和预算。采用 AR01–AR12 适用验收、真实入口正负对照及定向变异。只借鉴机制，不默认引入第三方 SDK 或平行状态机。
+
 ## 核心诊疗原则
 
 1. 每个门禁/字段/状态明确目的、输入、输出、状态所有者、真正约束和后果。无消费者或无用户需求的机制是审查候选，不可仅凭静态结果删除。
@@ -80,6 +87,7 @@ python scripts/clinic_scan.py /path/to/repo
 python scripts/clinic_db.py /path/to/copied.sqlite
 python scripts/clinic_model.py examples/entry-model.json
 python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
+python scripts/clinic_knowledge.py --runtime ARE01 ARE06
 python scripts/clinic_validate.py examples/clinic-report.json
 python -m unittest discover -s tests -v
 ```
@@ -87,7 +95,7 @@ python -m unittest discover -s tests -v
 - `clinic_scan`：Python AST 模块/内部导入、SCC、重复函数名与动态导入提示；不是全语言 ARCADE，也不是调用可达性证明。
 - `clinic_db`：只读 SQLite 元数据和完整性检查；不读取业务行，不创建/修改账本。优先使用可信离线副本；活动数据库须使用一致快照，不擅自复制 WAL 数据库。
 - `clinic_model`：有限显式图的可达性、安全反例、无法到达目标的状态和非目标循环提示；不是 TLA+ 公平活性证明。
-- `clinic_knowledge`：按精确卡片 ID 或关键词检索原包，不提升 candidate。
+- `clinic_knowledge`：默认检索原教材包，不提升 candidate；`--runtime` 检索 ARE 工程适配规则，附来源索引，不将 REFERENCE_ONLY 提升为目标证据。
 - `clinic_validate`：检查报告结构、状态和证据引用；结构通过不证明结论真实。
 
 ## 交付和证据等级

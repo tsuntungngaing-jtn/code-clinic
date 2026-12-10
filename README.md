@@ -1,4 +1,4 @@
-# Code Clinic v0.1.0
+# Code Clinic v0.2.0
 
 通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
@@ -17,12 +17,13 @@
 - `references/clinic-lenses.md`：Trellis、SRE、EDR、ARCADE-style、deslop-style、Statechart、Simple Database、TLA+ 八个视角。
 - `references/audit-playbook.md`：AUD01–AUD08。
 - `references/knowledge-routing.md`：按问题查四本教材知识卡。
+- `references/agent-runtime-knowledge-pack/`：15 份官方文档索引、8 张 ARE 工程规则、AR01–12 适用验收与定向变异规程。
 - `references/tool-matrix.md`：外部工具与实际验证边界。
 - `references/textbook-knowledge-pack/`：原始10文件原样保留。
 - `scripts/`：五个 Python 3.10+ 标准库 CLI。
 - `assets/`：报告 Markdown 模板及 JSON Schema。
 - `examples/`：有限状态图和报告示例，不是实际项目证据。
-- `tests/`：自带的18项回归测试。
+- `tests/`：原有18项及新增 ARE 知识包回归测试。
 - `VALIDATION.md`：本次打包真实验证记录。
 
 ## 本地自检
@@ -33,7 +34,12 @@ python scripts/clinic_scan.py /path/to/repo
 python scripts/clinic_db.py /path/to/consistent-offline.sqlite --quick-check
 python scripts/clinic_model.py examples/entry-model.json
 python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
+python scripts/clinic_knowledge.py --runtime ARE01 ARE06
 python scripts/clinic_validate.py examples/clinic-report.json
 ```
 
 工具不自动安装第三方库或写入目标，不应对活动生产数据库使用 immutable 模式。只在具备合法访问权限的仓库、离线副本及隔离环境中执行。需真实部署、CI、外部模型检查或独立复审时，由使用 Agent 在其实际环境执行，并记录限制。
+
+## v0.2.0 的工程诊疗扩展
+
+针对 Agent 执行活性，先检查真实生产者、既有授权、原生副作用与持久化，再决定是否修复。官方参考不是生产安全证明，使用者仍须按目标合同及实际环境验证。保留八项方法和所有教材卡，不默认安装 SDK。
