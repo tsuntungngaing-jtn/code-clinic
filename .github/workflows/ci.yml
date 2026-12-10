@@ -37,4 +37,5 @@ jobs:
           python scripts/clinic_model.py examples/entry-model.json
           python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
           python scripts/clinic_knowledge.py --runtime ARE01 ARE06
+          python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02
           python scripts/clinic_validate.py examples/clinic-report.json

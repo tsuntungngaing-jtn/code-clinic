@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "19d8493186c8d905dc88ad80245496105488ccd7f35f322031d4f10bd41b67b9",
+  "origin": "user-supplied agent-engineering-knowledge-pack.zip; inspected 2026-12-10",
+  "counts": {
+    "concepts": 62,
+    "rules": 18,
+    "formulas": 1,
+    "sources": 22
+  },
+  "files": {
+    "book-index.md": "053cc8af3fc3f886f6a3ade4a44e8a3a706340829d6892a524d2ad215fd1fb9a",
+    "concepts.jsonl": "1c8d5d5ea7185de2ac5bbb0d9fa718196649f53dd5305d344f7b1266bbebe21b",
+    "coverage.json": "7a698a5550ad6280d2a1d4ce841d4b940d191cec05f9f00b87c7fbbb3707e126",
+    "formula-index.jsonl": "21b59fd8265fe6ffb99ad742cb63aa3b129a34dffbf1064ff4630bf199c46935",
+    "integration.md": "29abb60e28819b796b09168f276b5d3e94191f8d425b29369a17b604e8d3d6b2",
+    "knowledge-graph.json": "30b47bf4fb7268cfbc47eed708dc73dd37c091c9bedb02817a1dc5e715f4c2a4",
+    "README.md": "b92cd9e3c0ca383f51ac2c800997dceaa4b34a505fd96cc7de4fe5a8d3638c67",
+    "rules.jsonl": "f97268e7c9ce7001546abb4bf345156943729ccca693b88548c81f7c149f6d46",
+    "source-index.json": "5e684e547187af98011b430fafe4471e1df78993ae9a8f1fec7ccaf83787de4f",
+    "validation-report.md": "7878d9a835f617ef621ecfecd1329ee20a69c3ed33a1ff27c22de19557ed7ec1",
+    "workflows.md": "3bf9d9b8d8c273a44671a5b7a3373fd812282bcfab1c4b9d7fccd6459ab300a9"
+  },
+  "source_status": "candidate; STRUCTURE_PASS reported by source, not independent semantic or SDK verification"
+}

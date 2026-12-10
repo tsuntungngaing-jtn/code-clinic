@@ -2,7 +2,7 @@
 name: code-clinic
 description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook and official agent-runtime engineering knowledge packs.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   language: "zh-CN, en"
   knowledge-status: "candidate"
   runtime-knowledge-status: "engineering_adaptation / REFERENCE_ONLY"
@@ -68,6 +68,10 @@ metadata:
 
 审查须明确合法长期委托的真实生产者及消费者；缺少入口不等于 FIRST；稳定授权身份与短期运行实例分开核验；独立领域判断、资源授权、确定性事实分离；保留原操作 ID、状态和预算。采用 AR01–AR12 适用验收、真实入口正负对照及定向变异。只借鉴机制，不默认引入第三方 SDK 或平行状态机。
 
+## Agent 工程与提示/上下文知识（v0.3.0）
+
+涉及 Agent 规划、独立科学判断、工具调用、任务派生、持久化或 Agent 评估，除 ARE 规程外，读 `references/agent-engineering-knowledge-pack/README.md`、`playbook.md`，按问题查 `--agent`。来自用户上传的81张候选卡；Git 内提供18条精简路由规则，完整原包通过指定 ZIP 校验导入，不把引用卡当作已独立验证。优先明确任务目标/输出、上下文选择、确定性编排/动态判断边界、独立角色、阶段产物、实际工具调用和完成条件。会话、业务状态和外部操作账本分别恢复。先机械评估、再领域评估，保留失败切片；不以提示或模型评分替代实际副作用、授权或现场证据。Windows 生命周期仍按 ARE07 和实际平台核对。只扩展现有诊疗流程，不创建新开发编号或运行门禁。
+
 ## 核心诊疗原则
 
 1. 每个门禁/字段/状态明确目的、输入、输出、状态所有者、真正约束和后果。无消费者或无用户需求的机制是审查候选，不可仅凭静态结果删除。
@@ -88,6 +92,7 @@ python scripts/clinic_db.py /path/to/copied.sqlite
 python scripts/clinic_model.py examples/entry-model.json
 python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
 python scripts/clinic_knowledge.py --runtime ARE01 ARE06
+python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02
 python scripts/clinic_validate.py examples/clinic-report.json
 python -m unittest discover -s tests -v
 ```

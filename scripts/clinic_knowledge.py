@@ -4,6 +4,7 @@ import argparse,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]/'references'/'textbook-knowledge-pack'
 RUNTIME=ROOT.parent/'agent-runtime-knowledge-pack'
+AGENT=ROOT.parent/'agent-engineering-knowledge-pack'
 
 def _match(cards,terms):
     return {term:[c for c in cards if term.casefold() in json.dumps(c,ensure_ascii=False).casefold()] if not any(c['id']==term for c in cards) else [c for c in cards if c['id']==term] for term in terms}
@@ -24,6 +25,37 @@ def runtime_lookup(terms):
         c['sources']=[sources[s] for s in c['source_ids']]
     return _match(cards,terms)
 
+def agent_lookup(terms):
+    import hashlib
+    original=AGENT/'original'
+    if original.exists():
+        manifest=json.loads((AGENT/'archive-manifest.json').read_text(encoding='utf-8'))
+        expected=manifest['files']
+        if not original.is_dir() or set(p.name for p in original.iterdir())!=set(expected) or any(
+                hashlib.sha256((original/name).read_bytes()).hexdigest()!=digest for name,digest in expected.items()):
+            raise ValueError('original agent knowledge pack integrity mismatch')
+        cards=[json.loads(line) for f in ('concepts.jsonl','rules.jsonl','formula-index.jsonl')
+               for line in (original/f).read_text(encoding='utf-8').splitlines() if line.strip()]
+        source_list=json.loads((original/'source-index.json').read_text(encoding='utf-8'))['sources']
+        sources={s['id']:s for s in source_list}
+        if len(cards)!=81 or len(sources)!=22 or len(source_list)!=22 or len({c['id'] for c in cards})!=81:
+            raise ValueError('original agent card or source count differs')
+        for c in cards:
+            if c['status']!='candidate' or not c['evidence']:
+                raise ValueError('invalid original agent evidence status')
+            c['sources']=[sources[e['source_id']] for e in c['evidence']]
+            c['evidence_level']='REFERENCE_ONLY'
+        return _match(cards,terms)
+    cards=[json.loads(line) for line in (AGENT/'routing-cards.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
+    if len(cards)!=18 or len({c['id'] for c in cards})!=18 or any(c['status']!='candidate' or
+            c['evidence_level']!='REFERENCE_ONLY' for c in cards):
+        raise ValueError('invalid agent routing card')
+    return _match(cards,terms)
+
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--runtime',action='store_true',help='query official engineering adaptations instead of textbook cards');p.add_argument('terms',nargs='+');a=p.parse_args();print(json.dumps((runtime_lookup if a.runtime else lookup)(a.terms),ensure_ascii=False,indent=2))
+    p=argparse.ArgumentParser(description=__doc__);group=p.add_mutually_exclusive_group()
+    group.add_argument('--runtime',action='store_true',help='query official runtime engineering adaptations')
+    group.add_argument('--agent',action='store_true',help='query uploaded agent engineering reference or bundled routing cards')
+    p.add_argument('terms',nargs='+');a=p.parse_args()
+    print(json.dumps((runtime_lookup if a.runtime else agent_lookup if a.agent else lookup)(a.terms),ensure_ascii=False,indent=2))
 if __name__=='__main__': main()

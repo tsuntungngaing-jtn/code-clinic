@@ -1,4 +1,4 @@
-# Code Clinic v0.2.0
+# Code Clinic v0.3.0
 
 通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
@@ -43,3 +43,7 @@ python scripts/clinic_validate.py examples/clinic-report.json
 ## v0.2.0 的工程诊疗扩展
 
 针对 Agent 执行活性，先检查真实生产者、既有授权、原生副作用与持久化，再决定是否修复。官方参考不是生产安全证明，使用者仍须按目标合同及实际环境验证。保留八项方法和所有教材卡，不默认安装 SDK。
+
+## v0.3.0 Agent 工程知识接入
+
+使用 `references/agent-engineering-knowledge-pack/playbook.md`，按需运行 `python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02`。Git 内含18条路由卡及原始 ZIP 的 SHA-256 清单；完整81张源卡通过 `python scripts/clinic_import_agent.py /path/to/agent-engineering-knowledge-pack.zip` 原样导入。未导入时不得声称完整原包已部署。现有教材及 ARE 不变；候选知识不升级为生产证据。

@@ -23,3 +23,7 @@
 ## 官方工程参考路由（v0.2.0）
 
 Agent/授权/恢复/入口/独立审核问题使用 `agent-runtime-knowledge-pack/README.md` 与 `playbook.md`。运行 `python scripts/clinic_knowledge.py --runtime ARE01 ARE06`，或关键词查询。ARE 规则与教材 candidate 分库，来源引用仅为 REFERENCE_ONLY；不改变教材知识包。
+
+## Agent 智能工程路由（v0.3.0）
+
+提示/上下文、科学审核、Agent Harness、动态编排、持久化与评估使用 `agent-engineering-knowledge-pack/playbook.md`；`--agent` 优先查已导入原包，否则查询内置18条候选适配卡。与 ARE 和原教材分库；避免重复 ID（如 dd-rule-02）跨库混用。
