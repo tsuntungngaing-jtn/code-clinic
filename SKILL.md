@@ -1,0 +1,99 @@
+---
+name: code-clinic
+description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with a source-indexed textbook knowledge pack.
+metadata:
+  version: "0.1.0"
+  language: "zh-CN, en"
+  knowledge-status: "candidate"
+---
+
+# Code Clinic | 代码与数据系统诊疗
+
+## 目标
+
+恢复用户真正需要的行为，而不是让报表、预检或测试数字变绿。先区分需求、设计假设、实际外部约束、代码缺陷与证据缺口；再定位第一个因果断点，选择最小可逆整改，验证安全性与执行活性。适用于一般软件，不绑定 Paper2Simu、COMSOL、操作系统或特定语言。
+
+## 入口与边界
+
+- `TRIAGE`：单个可定位缺陷；走最小必要的 AUD 阶段，说明未执行项。
+- `FULL_AUDIT`：反复失败、CI 通过但现场失败、升级回归、跨层状态不一致、用户要求全面体检；逐项走 AUD01–08。
+- `DATA_CLINIC`：算法、数据结构、数据库、并发与一致性；优先 L04、L06、L07、L08。
+- `DESIGN_REVIEW`：尚无运行系统；核对需求与模型，明确没有现场证据。
+- `REPAIR`：用户授权代码修改时，实际建立回归、修复、执行测试并提交证据；没有写权限则只给可用补丁/方案，不能声称已提交。
+
+冻结目标、基线版本、实际部署身份、最后已知成功、可变/不可变约束、授权范围与外部依赖。若用户只要求诊断，不擅自改代码。代码写权限不代表生产执行、许可证、账户、权限、部署或远程节点操作授权。优先使用隔离副本；不执行不可信仓库内容、不披露秘密、不自动安装第三方工具。除非用户明确要求且具备真实授权，不改变生产状态。不能模拟管理员授权、独立审查、真实原生执行或 CI。
+
+## 八项诊疗视角（L01–L08）
+
+| ID | 方法 | 核心问题 |
+|---|---|---|
+| L01 | Trellis / 需求追踪 | 这项机制究竟满足谁的什么需求？ |
+| L02 | SRE / 可靠性 | 第一个因果故障在哪？恢复是否真正可达？ |
+| L03 | EDR / 工程设计决策审查 | 哪些旧假设应保留、替换或废止？ |
+| L04 | ARCADE-style / 架构依赖 | 生产者、消费者、数据所有者、依赖及执行入口是否完整？ |
+| L05 | deslop-please-style / 减法重构 | 是否有重复、无消费者、无价值的门禁或抽象？ |
+| L06 | Statechart / 状态机 | 状态、事件、守卫、恢复、超时是否合理？ |
+| L07 | Simple Database / 数据系统 | 是否只有可信状态所有者？事务、幂等、索引、迁移是否正确？ |
+| L08 | TLA+ / 形式化与性质验证 | 安全不变量及合法任务的活性是否成立？ |
+
+八项视角是本 Skill 的工程组合，不等同于已安装八个第三方工具。具体方法见 `references/clinic-lenses.md`；实际工具可用性按 `references/tool-matrix.md` 核验。EDR 指本 Skill 的工程设计/决策复审约定；Simple Database 指优先采用简单可靠的数据存储原则，不假定某个同名软件包。
+
+## 执行顺序：AUD01–AUD08
+
+1. **AUD01 历史定位**：核对真实版本、last-known-good、故障 oracle；仅对可比版本用 git bisect，不可测版本记 UNTESTABLE。
+2. **AUD02 差异审查**：源码、调用者/被调用者、数据契约、异常、部署及测试；建立需求—实现—证据追踪表。
+3. **AUD03 架构与数据体检**：调用图、依赖图、DSM、SCC、生产者/消费者、状态所有权、事务边界、数据结构和复杂度。
+4. **AUD04 正常/失败对照**：从真实用户入口逐站对照身份、输入、权限、资源、执行、持久化、结果；不以局部 PASS 替代端到端证据。
+5. **AUD05 最小复现**：构造正例、失败例、非法负例；单变量故障注入；识别首个因果断点和反事实。
+6. **AUD06 状态与性质**：设计状态图、并发历史、属性测试及有界模型；安全和活性分开报告，记录公平性、外部依赖与模型边界。
+7. **AUD07 测试有效性**：验证副作用及实际行为；故意恢复错误（隔离副本）检查定向变异；报告 killed/survived/error/not-run。
+8. **AUD08 整改与复审**：先证明失败，再最小修复，执行影响范围回归及真实入口集成，复查精确 HEAD/CI；报告未通过项与下一步。
+
+详细输入、输出、停止规则见 `references/audit-playbook.md`。同一故障三次无效因果修复后，必须重新评估架构及测试 oracle，不继续堆补丁；不能放宽真实安全约束。
+
+## 读教材知识包（按需）
+
+原始知识包完整保存在 `references/textbook-knowledge-pack/`。先读 `references/knowledge-routing.md`，按问题选择卡片，而不是全部载入。
+
+- 4 本书，49 概念、13 规则、2 公式，共 64 张候选卡。
+- `source-index.json`、`coverage.json`、`knowledge-graph.json` 保留原始来源、覆盖及候选状态。
+- 教材主张引用卡片 ID、source_id、物理 PDF 页码。区分 source/derived/inference，不能把候选推断当作原文或生产规则。
+- 原 PDF 未随包交付；需要原文复核时，要求取得对应版本/哈希的合法来源。原包验证报告并非本 Skill 的验证结果。
+- 工程方法、示例、脚本是 Code Clinic 的原创工程适配，不宣称由教材直接推出。
+
+## 核心诊疗原则
+
+1. 每个门禁/字段/状态明确目的、输入、输出、状态所有者、真正约束和后果。无消费者或无用户需求的机制是审查候选，不可仅凭静态结果删除。
+2. 区分确定性事实验证、资源授权和专业判断。真实授权可复用；不能将缺失证据变为默认允许。合法权限有效时避免重复审批；未知状态只阻断相关风险范围。
+3. 同一操作超时不表示失败、未启动或可重试。查原操作与实际副作用；在幂等性和原身份已证明时才重试。不要重置原预算或凭缺文件推断首次。
+4. 分离 FIRST、REGISTERED_NOT_STARTED、RESTORE、UNKNOWN。FIRST 必须有真实来源；初始化事务原子发布、不覆盖、可恢复；技术版本身份不同于授权。
+5. 使用简单数据模型和单一可信所有者；派生视图可重建。检查重复 ID、孤儿引用、事务交错、丢失确认、时钟、迁移兼容与查询成本。
+6. 安全性不能靠拒绝所有工作证明；活性不能靠放行未知权限证明。要同时验证合法任务能完成、非法任务不会执行。
+7. 从实际入口走到目标副作用。隔离环境只替换必要的外部边界；记录 mock、skip 和 field-not-run；局部测试绿不能证明生产闭环。
+
+## 自带轻量工具（Python 3.10+，标准库）
+
+在 skill 根目录运行，所有工具默认只读目标，JSON 输出写 stdout。重定向由调用者决定；不得把生成报告写进生产数据库。
+
+```sh
+python scripts/clinic_scan.py /path/to/repo
+python scripts/clinic_db.py /path/to/copied.sqlite
+python scripts/clinic_model.py examples/entry-model.json
+python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
+python scripts/clinic_validate.py examples/clinic-report.json
+python -m unittest discover -s tests -v
+```
+
+- `clinic_scan`：Python AST 模块/内部导入、SCC、重复函数名与动态导入提示；不是全语言 ARCADE，也不是调用可达性证明。
+- `clinic_db`：只读 SQLite 元数据和完整性检查；不读取业务行，不创建/修改账本。优先使用可信离线副本；活动数据库须使用一致快照，不擅自复制 WAL 数据库。
+- `clinic_model`：有限显式图的可达性、安全反例、无法到达目标的状态和非目标循环提示；不是 TLA+ 公平活性证明。
+- `clinic_knowledge`：按精确卡片 ID 或关键词检索原包，不提升 candidate。
+- `clinic_validate`：检查报告结构、状态和证据引用；结构通过不证明结论真实。
+
+## 交付和证据等级
+
+使用 `assets/report-template.md` 与 `assets/report.schema.json`；必要时写 `clinic-report.json`，同时输出人类可读报告。每项 AUD 与八个视角都注明实际执行/未执行与理由。
+
+状态：`NOT_RUN`, `UNTESTABLE`, `BLOCKED`, `FAIL`, `STATIC_FINDING`, `IMPLEMENTED`, `CONTROLLED_PASS`, `FIELD_PASS`。报告级别与单项检查分开。已修复项注明新旧版本、回归命令、退出码、真实输出/日志、mock 边界。FIELD_PASS 只可由真实现场证据支持。未经复核的旧记忆、用户报告和第三方材料注明来源和不确定性。
+
+最终必须回答：实际恢复了什么？还卡在哪里？为何不是重复审批或新门禁？有哪些尚未测试的条件？有没有增加复杂度？下一步最小可执行任务是什么？若不能进行修改或测试，直接说明，不伪造提交或背景运行。
