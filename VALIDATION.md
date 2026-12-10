@@ -3,7 +3,7 @@
 - 环境：Python 3.13.5，SQLite 3.46.1，Linux 隔离容器。
 - 输入知识包 SHA-256：`d0f20b01cdd1a75e6a62ed29760ffdfab37563f5870c871094f4ac0d48d521cf`。原始10文件逐字节比对一致，64张卡的 ID、来源引用及 candidate 状态检查通过。
 - 自带测试：18/18 PASS，0 skipped；五个 CLI 均实际进行了冒烟测试。
-- 测试包括 import SCC、语法错误、动态导入提示、扫描上限、长链 SCC、SQLite 只读及原哈希不变、缺失文件及 WAL sidecar 拒绝、模型安全反例、无法完成的路径、候选卡来源和报告证据结构。
+- 测试包括 import SCC、语法错误、动态导入提示、扫描上限、长链 SCC、SQLite 只读及原哈希不变、缺失文件及 WAL sidecar 拒绝、模型安全反例、无法完成的路径、循环提示、候选卡来源和报告证据结构。
 - 未执行：外部 ARCADE、Trellis 插件、deslop-please、Import Linter、TLA+/TLC、P、Hypothesis、mutmut、MCP Inspector、Windows Sysinternals、实际目标仓库诊疗及真实独立复审。未安装任何外部工具。
 - 原教材 PDF 不在输入 ZIP 中；本轮未复核原书页，也未将知识卡晋级。原包的历史测试与此次测试分开。
 - 此验证仅覆盖本技能的工具及包装，不证明任何目标系统完成生产整改。

@@ -1,10 +1,39 @@
-# Code Clinic
+# Code Clinic v0.1.0
 
-通用代码与数据系统诊疗 Skill。采用八项诊疗视角（Trellis、SRE、EDR、ARCADE-style、deslop-please-style、Statechart、Simple Database、TLA+）与 AUD01–AUD08 工作流。
+通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
-## Import status
+## 使用方式
 
-The original Code Clinic v0.1.0 package is being imported. The complete local archive contains 27 files and 18 self-tests. A successful repository initialization is not evidence that all package files have been uploaded or CI has passed.
+1. 解压，保留 `code-clinic/` 完整目录；在支持 Agent Skills 的客户端中，按该客户端的 Skill 安装方式导入目录或将目录放入已配置的 Skills 路径。普通聊天也可上传整个 ZIP，并明确要求读取 `SKILL.md` 及需要的 references；是否能直接执行脚本取决于当前客户端的工具权限。
+2. 启用后输入：
 
-No textbook PDFs are included. Source-indexed knowledge cards are candidate summaries, not independently verified textbook extracts. All original textbook rights remain with their respective owners.
+> 使用 code-clinic，模式 FULL_AUDIT + REPAIR。对目标仓库按八个诊疗视角及 AUD01–AUD08 实际检查、复现、整改与验证。优先恢复目标行为，允许删除冗余代码，保留真实授权及数据约束。报告确切源码、测试、CI 和未运行项。不要擅自部署或操作生产环境。
 
+3. 对单一 BUG 使用 TRIAGE；算法/数据库问题使用 DATA_CLINIC。调用者可明确只读、隔离测试或代码写入范围。
+
+## 目录
+
+- `SKILL.md`：触发、流程、边界与交付规范。
+- `references/clinic-lenses.md`：Trellis、SRE、EDR、ARCADE-style、deslop-style、Statechart、Simple Database、TLA+ 八个视角。
+- `references/audit-playbook.md`：AUD01–AUD08。
+- `references/knowledge-routing.md`：按问题查四本教材知识卡。
+- `references/tool-matrix.md`：外部工具与实际验证边界。
+- `references/textbook-knowledge-pack/`：原始10文件原样保留。
+- `scripts/`：五个 Python 3.10+ 标准库 CLI。
+- `assets/`：报告 Markdown 模板及 JSON Schema。
+- `examples/`：有限状态图和报告示例，不是实际项目证据。
+- `tests/`：自带的18项回归测试。
+- `VALIDATION.md`：本次打包真实验证记录。
+
+## 本地自检
+
+```sh
+python -m unittest discover -s tests -v
+python scripts/clinic_scan.py /path/to/repo
+python scripts/clinic_db.py /path/to/consistent-offline.sqlite --quick-check
+python scripts/clinic_model.py examples/entry-model.json
+python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
+python scripts/clinic_validate.py examples/clinic-report.json
+```
+
+工具不自动安装第三方库或写入目标，不应对活动生产数据库使用 immutable 模式。只在具备合法访问权限的仓库、离线副本及隔离环境中执行。需真实部署、CI、外部模型检查或独立复审时，由使用 Agent 在其实际环境执行，并记录限制。
