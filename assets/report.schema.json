@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Code Clinic report structure",
+  "type": "object",
+  "required": [
+    "target",
+    "baseline",
+    "expected",
+    "observed",
+    "oracle",
+    "scope",
+    "conclusion",
+    "checks",
+    "evidence",
+    "findings",
+    "limitations"
+  ],
+  "properties": {
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baseline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oracle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "conclusion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "method",
+          "limitations",
+          "evidence_ids"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "AUD01",
+              "AUD02",
+              "AUD03",
+              "AUD04",
+              "AUD05",
+              "AUD06",
+              "AUD07",
+              "AUD08",
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06",
+              "L07",
+              "L08"
+            ]
+          },
+          "status": {
+            "enum": [
+              "NOT_RUN",
+              "UNTESTABLE",
+              "BLOCKED",
+              "FAIL",
+              "STATIC_FINDING",
+              "IMPLEMENTED",
+              "CONTROLLED_PASS",
+              "FIELD_PASS"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "level",
+          "locator",
+          "target_ref",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "enum": [
+              "USER_REPORT",
+              "STATIC",
+              "CONTROLLED",
+              "FIELD",
+              "CHANGE",
+              "MODEL"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "location",
+          "requirement",
+          "observation",
+          "decision",
+          "remaining_risk",
+          "evidence_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "remaining_risk": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "description": "Use clinic_validate.py for cross-reference, unique check ID and evidence-level constraints."
+}

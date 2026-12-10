@@ -1,0 +1,128 @@
+{
+  "target": "Synthetic example only",
+  "baseline": "example-v1",
+  "expected": "A legitimate operation reaches its terminal state",
+  "observed": "Example has an UNKNOWN recovery branch",
+  "oracle": "Observe original operation result without duplicate submission",
+  "scope": "Explicit model; no real repository mutation",
+  "conclusion": "Illustrative template only; no actual target audit",
+  "checks": [
+    {
+      "id": "AUD01",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD02",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD03",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD04",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD05",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD06",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD07",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "AUD08",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L01",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L02",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L03",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L04",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L05",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L06",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L07",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    },
+    {
+      "id": "L08",
+      "status": "NOT_RUN",
+      "method": "Example placeholder; replace with actual method",
+      "limitations": "No actual target execution",
+      "evidence_ids": []
+    }
+  ],
+  "evidence": [],
+  "findings": [],
+  "limitations": [
+    "Illustrative example; no claimed test or field evidence."
+  ]
+}

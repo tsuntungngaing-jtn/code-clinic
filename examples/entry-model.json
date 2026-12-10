@@ -1,0 +1,40 @@
+{
+  "states": [
+    "REGISTERED",
+    "RUNNING",
+    "DONE",
+    "UNKNOWN"
+  ],
+  "initial": "REGISTERED",
+  "goals": [
+    "DONE"
+  ],
+  "bad": [],
+  "transitions": [
+    {
+      "from": "REGISTERED",
+      "event": "authorized_dispatch",
+      "to": "RUNNING"
+    },
+    {
+      "from": "RUNNING",
+      "event": "commit",
+      "to": "DONE"
+    },
+    {
+      "from": "RUNNING",
+      "event": "lost_ack",
+      "to": "UNKNOWN"
+    },
+    {
+      "from": "UNKNOWN",
+      "event": "verified_original_result",
+      "to": "DONE"
+    },
+    {
+      "from": "UNKNOWN",
+      "event": "still_uncertain",
+      "to": "UNKNOWN"
+    }
+  ]
+}
