@@ -1,0 +1,39 @@
+name: Code Clinic self-test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  self-test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.13"]
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run original regression suite
+        run: python -m unittest discover -s tests -v
+      - name: Smoke-test all five diagnostic CLIs
+        run: |
+          python scripts/clinic_scan.py scripts
+          python -c "import sqlite3; from contextlib import closing; from pathlib import Path; p=Path('clinic-ci.sqlite'); assert not p.exists(); c=sqlite3.connect(p); c.execute('CREATE TABLE jobs (id INTEGER PRIMARY KEY)'); c.commit(); c.close()"
+          python scripts/clinic_db.py clinic-ci.sqlite --quick-check
+          python scripts/clinic_model.py examples/entry-model.json
+          python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
+          python scripts/clinic_validate.py examples/clinic-report.json
