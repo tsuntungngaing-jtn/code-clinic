@@ -1,8 +1,8 @@
 ---
 name: code-clinic
-description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook, agent engineering and model-based acceptance testing and bootstrap/lifecycle engineering guidance.
+description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook, agent engineering and model-based acceptance testing and bootstrap/lifecycle engineering and source-indexed system implementation guidance.
 metadata:
-  version: "0.4.6"
+  version: "0.4.7"
   language: "zh-CN, en"
   knowledge-status: "candidate"
   runtime-knowledge-status: "engineering_adaptation / REFERENCE_ONLY"
@@ -84,6 +84,17 @@ metadata:
 
 固定适用 B01–B08 联合验收，尤其要求从空项目登记与合法节点委托出发，经实际生产者到真实消费者，并越过已复现的原始阻断；必要 OS/AI/vendor 边界可受控，但不能预制被测登记、回执或模拟被测协调器。失败返回具体文件、函数、行号、异常/守卫、原始 OS 错误及缺失生产者。保留原始身份、历史和预算。通过下一站点的有限验收不等于全系统或现场完成；不因后续非必要范围阻止该站结案。BLE 是内部工程组合，不新增运行门禁，不默认引入第三方平台。
 
+
+## 系统级实施工程（SIE，v0.4.7）
+
+遇到实际生产者缺失、Windows 动态服务、独立隔离观察、可信实例重绑、持久化恢复或端到端集成失败时，必须读取 `references/system-implementation-knowledge-pack/playbook.md`，沿用 AUD/ARE/BLE/MBT，按 SIE01–05 实施，而非增加审计门禁。
+
+- 新教材包：DDIA 2017 年版、Windows Internals 第七版两卷；23 概念、8 候选规则。原 PDF 未附，23 章部分覆盖，DDIA 第12章缺失，所有工程使用仍为 REFERENCE_ONLY。
+- 使用 `python scripts/clinic_knowledge.py --system WI1-C07 DDIA-C08 R04` 查询内置31条精简路由卡；使用 `python scripts/import_system_pack.py "/path/to/textbook-knowledge-pack(1).zip"` 校验并导入完整原始知识包，再用同一入口检索。保留原状态、来源及页码；不得把原包 verified 当独立复核。
+- 优先核验实际 checkout、运行工具和权限。能写 GitHub 不等于能执行完整测试。无法本地验证时采用已授权隔离 CI 或明确未执行；不声称后续自动完成。
+- `python examples/system_reference.py -v` 提供便携子进程配置握手、SQLite 丢失响应恢复两个小实验。不是 Windows 安全边界、真实独立证明、Provider 恢复或目标系统验收。其余参考实现按 playbook 明确 NOT_RUN。
+- 复用原始授权及账本；只在必要测试边界使用受控外部依赖，实际执行生产入口，记录副作用、原始操作身份、预算、错误及精确 HEAD。严格服从用户冻结的有限交付范围，不扩展到后续功能。
+
 ## 核心诊疗原则
 
 1. 每个门禁/字段/状态明确目的、输入、输出、状态所有者、真正约束和后果。无消费者或无用户需求的机制是审查候选，不可仅凭静态结果删除。
@@ -106,6 +117,8 @@ python scripts/clinic_mbt.py examples/mbt-model.json
 python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
 python scripts/clinic_knowledge.py --runtime ARE01 ARE06
 python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02
+python scripts/clinic_knowledge.py --system WI1-C07 DDIA-C08 R04
+python examples/system_reference.py -v
 python scripts/clinic_validate.py examples/clinic-report.json
 python -m unittest discover -s tests -v
 ```
