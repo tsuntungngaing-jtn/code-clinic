@@ -1,0 +1,697 @@
+{
+  "schema": "clinic-system-routing/1",
+  "archive_sha256": "a2df30f1c0d41b2ecddbf14f49f6850cb93e7f09b8a2b2432687c530b725597b",
+  "coverage": "23 partially covered chapters; DDIA chapter 12 missing; original PDFs not available for independent recheck",
+  "sources": [
+    {
+      "id": "DDIA",
+      "title": "Designing Data-Intensive Applications",
+      "edition": "2017",
+      "page_count": 491,
+      "sha256": "905e1348c2b7955a3e799998ce9b45993b5c8cfa9ef6b93931af7a780b71ac02"
+    },
+    {
+      "id": "WI1",
+      "title": "Windows Internals, Part 1",
+      "edition": "7th edition",
+      "page_count": 1120,
+      "sha256": "058d7677bc338246f1df73c66785d2e7275f5d0e025ba117bac9c33f95c96298"
+    },
+    {
+      "id": "WI2",
+      "title": "Windows Internals, Part 2",
+      "edition": "7th edition",
+      "page_count": 1224,
+      "sha256": "690ddfc42d1a8a143834e2b22e8ff5955e6a1f427398a726916b458cac8a8e41"
+    }
+  ],
+  "cards": [
+    {
+      "id": "DDIA-C01",
+      "title": "尾延迟",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 1,
+          "pdf_range": [
+            35,
+            36
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "并行依赖的最慢响应可能放大端到端尾延迟。"
+      }
+    },
+    {
+      "id": "DDIA-C02",
+      "title": "关系密度",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 2,
+          "pdf_range": [
+            61,
+            61
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "按关系和查询路径选数据模型。"
+      }
+    },
+    {
+      "id": "DDIA-C03",
+      "title": "追加写与段合并",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 3,
+          "pdf_range": [
+            95,
+            95
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "追加日志与封存段支持后续合并及读取。"
+      }
+    },
+    {
+      "id": "DDIA-C04",
+      "title": "Avro 读写模式",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 4,
+          "pdf_range": [
+            141,
+            143
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "滚动升级需要区分读写模式兼容方向。"
+      }
+    },
+    {
+      "id": "DDIA-C05",
+      "title": "读己之写",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 5,
+          "pdf_range": [
+            178,
+            178
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "写入者随后读到自己的更新，承诺有范围。"
+      }
+    },
+    {
+      "id": "DDIA-C06",
+      "title": "分区热点",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 6,
+          "pdf_range": [
+            215,
+            217
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "键分布与访问频率决定负载。"
+      }
+    },
+    {
+      "id": "DDIA-C07",
+      "title": "写偏斜",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 7,
+          "pdf_range": [
+            259,
+            261
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "交叠事务更新不同记录可能破坏共享不变量。"
+      }
+    },
+    {
+      "id": "DDIA-C08",
+      "title": "超时歧义",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 8,
+          "pdf_range": [
+            293,
+            293
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "未收到回应不能判定远端是否完成。"
+      }
+    },
+    {
+      "id": "DDIA-C09",
+      "title": "线性一致性",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 9,
+          "pdf_range": [
+            336,
+            337
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "单副本视图须符合实时操作顺序。"
+      }
+    },
+    {
+      "id": "DDIA-C10",
+      "title": "批处理输入输出",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 10,
+          "pdf_range": [
+            407,
+            409
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "独立派生输出便于重新处理。"
+      }
+    },
+    {
+      "id": "DDIA-C11",
+      "title": "幂等重放",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 11,
+          "pdf_range": [
+            483,
+            484
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "重复操作、事件顺序、并发及外部副作用分别核对。"
+      }
+    },
+    {
+      "id": "WI1-C01",
+      "title": "进程和线程",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 1,
+          "pdf_range": [
+            27,
+            38
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "进程组织资源，线程承担执行。"
+      }
+    },
+    {
+      "id": "WI1-C02",
+      "title": "虚拟化边界",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 2,
+          "pdf_range": [
+            74,
+            74
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "虚拟化机制可以隔离部分敏感状态。"
+      }
+    },
+    {
+      "id": "WI1-C03",
+      "title": "作业对象",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 3,
+          "pdf_range": [
+            186,
+            186
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "管理进程集合，检查子进程继承及脱离条件。"
+      }
+    },
+    {
+      "id": "WI1-C04",
+      "title": "优先级反转",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 4,
+          "pdf_range": [
+            260,
+            260
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "高优先级线程可能等待低优先级持有者，先定位持有者。"
+      }
+    },
+    {
+      "id": "WI1-C05",
+      "title": "内存管理",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 5,
+          "pdf_range": [
+            322,
+            322
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "区分虚拟内存、共享与映射文件。"
+      }
+    },
+    {
+      "id": "WI1-C06",
+      "title": "I/O 请求包",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 6,
+          "pdf_range": [
+            502,
+            502
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "区分 IRP 路径与 Fast I/O。"
+      }
+    },
+    {
+      "id": "WI1-C07",
+      "title": "访问令牌",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 7,
+          "pdf_range": [
+            627,
+            627
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "区分实际安全上下文、请求权限与对象控制信息。"
+      }
+    },
+    {
+      "id": "WI2-C08",
+      "title": "对象管理器",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 8,
+          "pdf_range": [
+            144,
+            145
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "区分对象生命周期与引用句柄。"
+      }
+    },
+    {
+      "id": "WI2-C09",
+      "title": "Hyper-V 分区",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 9,
+          "pdf_range": [
+            277,
+            278
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "根分区管理，子分区资源路径随配置而异。"
+      }
+    },
+    {
+      "id": "WI2-C10",
+      "title": "ETW",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 10,
+          "pdf_range": [
+            550,
+            551
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "区分事件提供者、会话控制者和消费者。"
+      }
+    },
+    {
+      "id": "WI2-C11",
+      "title": "文件缓存一致性",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 11,
+          "pdf_range": [
+            612,
+            614
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "分别检查可见性、写回及持久化。"
+      }
+    },
+    {
+      "id": "WI2-C12",
+      "title": "启动阶段",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 12,
+          "pdf_range": [
+            827,
+            830
+          ]
+        }
+      ],
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "根据最后一个已完成阶段定位启动问题。"
+      }
+    },
+    {
+      "id": "R01",
+      "title": "评估负载下的延迟",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 1,
+          "pdf_range": [
+            35,
+            36
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "记录相同边界的负载与分位数，比较基线。",
+        "original_concept": "DDIA-C01",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R02",
+      "title": "保证读己之写",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 5,
+          "pdf_range": [
+            178,
+            178
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "明确写入身份与副本进度，测试延迟副本。",
+        "original_concept": "DDIA-C05",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R03",
+      "title": "校验跨记录约束",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 7,
+          "pdf_range": [
+            259,
+            261
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "交叠事务测试共享不变量；检查隔离和锁范围。",
+        "original_concept": "DDIA-C07",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R04",
+      "title": "不确定完成状态",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 8,
+          "pdf_range": [
+            293,
+            293
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "先读原操作结果；仅在幂等契约成立时重试。",
+        "original_concept": "DDIA-C08",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R05",
+      "title": "验证流处理重放",
+      "evidence": [
+        {
+          "source_id": "DDIA",
+          "chapter": 11,
+          "pdf_range": [
+            483,
+            484
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "在输出完成而检查点未推进时重启，核查副作用。",
+        "original_concept": "DDIA-C11",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R06",
+      "title": "定位优先级反转",
+      "evidence": [
+        {
+          "source_id": "WI1",
+          "chapter": 4,
+          "pdf_range": [
+            260,
+            260
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "以持有、等待、释放时间线复核阻塞链。",
+        "original_concept": "WI1-C04",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R07",
+      "title": "建立 ETW 观测范围",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 10,
+          "pdf_range": [
+            550,
+            551
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "记录事件提供者、会话、时间窗及丢失事件。",
+        "original_concept": "WI2-C10",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    },
+    {
+      "id": "R08",
+      "title": "区分缓存可见与落盘",
+      "evidence": [
+        {
+          "source_id": "WI2",
+          "chapter": 11,
+          "pdf_range": [
+            612,
+            614
+          ]
+        }
+      ],
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "content": {
+        "summary": "以受控恢复测试核对真实持久性。",
+        "original_concept": "WI2-C11",
+        "unknown_behavior": "NEEDS_EVIDENCE"
+      }
+    }
+  ]
+}
