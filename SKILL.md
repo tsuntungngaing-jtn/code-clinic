@@ -2,7 +2,7 @@
 name: code-clinic
 description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook, agent engineering and model-based acceptance testing and bootstrap/lifecycle engineering and source-indexed system implementation guidance.
 metadata:
-  version: "0.4.7"
+  version: "0.4.8"
   language: "zh-CN, en"
   knowledge-status: "candidate"
   runtime-knowledge-status: "engineering_adaptation / REFERENCE_ONLY"
@@ -94,6 +94,15 @@ metadata:
 - 优先核验实际 checkout、运行工具和权限。能写 GitHub 不等于能执行完整测试。无法本地验证时采用已授权隔离 CI 或明确未执行；不声称后续自动完成。
 - `python examples/system_reference.py -v` 提供便携子进程配置握手、SQLite 丢失响应恢复两个小实验。不是 Windows 安全边界、真实独立证明、Provider 恢复或目标系统验收。其余参考实现按 playbook 明确 NOT_RUN。
 - 复用原始授权及账本；只在必要测试边界使用受控外部依赖，实际执行生产入口，记录副作用、原始操作身份、预算、错误及精确 HEAD。严格服从用户冻结的有限交付范围，不扩展到后续功能。
+
+## 生产系统集成工程（PSI，v0.4.8）
+
+遇到服务角色切换、隔离控制评估、动态启动绑定、历史/数据库迁移、产物权限合同及部署到实际执行的整合问题，读取 `references/production-integration-knowledge-pack/playbook.md` 与 `acceptance-matrix.md`；按 PSI01–06 路由，沿用 SIE/BLE/MBT/AUD，不新增运行门禁。
+
+- 合并用户生产运维包（3本书、32概念、8派生候选规则）及先前17项 Microsoft/PyWin32/NIST 官方索引。保留40条精简教材路由和6项原创模块，原包通过 SHA-256 精确导入。84章仅27章选段复核，57章只索引；原 PDF 未附；upstream verified 不等于独立复核。全部工程应用 REFERENCE_ONLY。
+- `python scripts/clinic_knowledge.py --psi PSI04 OPS-R06 RD-C03-02` 查询；`python scripts/import_production_pack.py /path/to/production-operations-knowledge-pack.zip` 保留完整原卡。未导入时只能使用精简索引。原有 DDIA、Windows Internals 继续通过 --system 使用。
+- 明确真实生产者/消费者、服务应用就绪、旧状态兼容及真实控制观察；只在合法授权及受控测试资源范围内工作，禁止放宽原信任或以合成观察替代实际事实。NIST 控制项为选读参考，不声明合规；PyWin32 示例与实际安装版本核对，不照搬宽权限演示。
+- 迁移按先兼容、再迁移和完整性核验、后清理的次序；保持原任务、原历史、原预算。端到端联合测试从真实最小合法输入开始，故障前后验证可观察副作用。记录所有尚未闭合软件路径及现场限制。
 
 ## 核心诊疗原则
 

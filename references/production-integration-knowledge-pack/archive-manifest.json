@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "4daa275386bbcd6f8d1991b54b6aea8337fb0475a4cb829eb90a3557cc6f19a8",
+  "prefix": "production-operations-knowledge-pack/",
+  "files": {
+    "concepts.jsonl": "a1b6aa1db7851c3cd6ac8a4fe17d7438f8ed85d0948042bbeb6b386f4f0523da",
+    "coverage.json": "ad27d27efe79ec11149342d75f249c74e03879096437448692f7d12a6fc4118b",
+    "formula-index.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "integration.md": "8c53a12d5eddc3f13adfdcb03bbad7b28cb4831f4adcc1f64aa2f53f4e7405c2",
+    "README.md": "3f501f0e354e1f0194be5b00f21c717553c72f762bb3168ab4c85174c4ed60d5",
+    "rules.jsonl": "d926bc4eb868c7ca285265f13f50f73b9c58df1b053d83d05c87cea8864ef63d",
+    "source-index.json": "6b5b7ee812cb912afe596c237a5999c3bb0f4b9019740059d601f1e9c43b439c",
+    "validation-report.md": "59fd121c16d02266a4588cf14fa2aacb9b885212960a91a780ce706217ff20a6",
+    "workflows.md": "9d136c1ab7319d600d8d9f1bec98c8485cdab98c96e20408c7575b354948124e",
+    "知识卡速查.md": "68ace58589f11591ae8c4d02a03a254a50e7b644b881e7e771c2719ba9409f45",
+    "章节索引.md": "857ff42318c241519a9dccb04c39427fd398dc4b4e55feab2fb2b1b16d8b5f80"
+  }
+}

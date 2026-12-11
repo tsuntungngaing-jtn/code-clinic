@@ -1,0 +1,1377 @@
+{
+  "schema": "psi-routing/1",
+  "sources": [
+    {
+      "id": "RI",
+      "title": "Release It!",
+      "edition": "2nd ed.",
+      "sha256": "02f377af78896cc71d242fe306c526ebe399606010f71fd4b5dcf65256d4269b",
+      "pdf_pages": 366,
+      "status": "REFERENCE_ONLY",
+      "verification": "source metadata from uploaded pack; original PDF not supplied in this turn"
+    },
+    {
+      "id": "PSNA",
+      "title": "The Practice of System and Network Administration, Volume 1",
+      "edition": "3rd ed., vol. 1",
+      "sha256": "92adc266086e3368f4ede1b413cc1e21b1775f09fa64240d80787c34273ce2d4",
+      "pdf_pages": 1553,
+      "status": "REFERENCE_ONLY",
+      "verification": "source metadata from uploaded pack; original PDF not supplied in this turn"
+    },
+    {
+      "id": "RD",
+      "title": "Refactoring Databases: Evolutionary Database Design",
+      "edition": "2006 first edition",
+      "sha256": "bbdd627b93b40f3c7300f9d2ad796aec6f27c2f00d543dffac2143bdf6764cb9",
+      "pdf_pages": 356,
+      "status": "REFERENCE_ONLY",
+      "verification": "source metadata from uploaded pack; original PDF not supplied in this turn"
+    },
+    {
+      "id": "MS01",
+      "title": "Service State Transitions",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-status-transitions",
+      "mapping": [
+        "D04",
+        "D06"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS02",
+      "title": "RegisteredTask object",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/taskschd/registeredtask",
+      "mapping": [
+        "D04",
+        "D06"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS03",
+      "title": "File Security and Access Rights",
+      "url": "https://learn.microsoft.com/en-us/windows/desktop/FileIO/file-security-and-access-rights",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS04",
+      "title": "Access Tokens",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/secauthz/access-tokens",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS05",
+      "title": "How AccessCheck Works",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/secauthz/how-dacls-control-access-to-an-object",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS06",
+      "title": "Named Pipe Security and Access Rights",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipe-security-and-access-rights",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS07",
+      "title": "IRegisteredTask::Run",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/taskschd/nf-taskschd-iregisteredtask-run",
+      "mapping": [
+        "D06"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS08",
+      "title": "Security Contexts for Tasks",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/TaskSchd/security-contexts-for-running-tasks",
+      "mapping": [
+        "F00",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS09",
+      "title": "TaskFolder.RegisterTaskDefinition",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/taskschd/taskfolder-registertaskdefinition",
+      "mapping": [
+        "F00",
+        "D06"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "MS10",
+      "title": "TASK_LOGON_TYPE",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/taskschd/ne-taskschd-task_logon_type",
+      "mapping": [
+        "F00",
+        "D06",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived"
+    },
+    {
+      "id": "PY01",
+      "title": "win32serviceutil.py",
+      "url": "https://github.com/mhammond/pywin32/blob/main/win32/Lib/win32serviceutil.py",
+      "mapping": [
+        "D04",
+        "D06"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "mutable main; match actual installed version"
+    },
+    {
+      "id": "PY02",
+      "title": "pipeTestService.py",
+      "url": "https://github.com/mhammond/pywin32/blob/main/win32/Demos/service/pipeTestService.py",
+      "mapping": [
+        "D04",
+        "D05"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "mutable main; match actual installed version",
+      "warning": "Demo permissions are not a production security policy."
+    },
+    {
+      "id": "PY03",
+      "title": "win32security.i",
+      "url": "https://github.com/mhammond/pywin32/blob/main/win32/src/win32security.i",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "mutable main; match actual installed version"
+    },
+    {
+      "id": "PY04",
+      "title": "PyWin32 upstream repository",
+      "url": "https://github.com/mhammond/pywin32",
+      "mapping": [
+        "F00",
+        "D04",
+        "D06",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "mutable main; match actual installed version"
+    },
+    {
+      "id": "NI01",
+      "title": "SP 800-53A Rev.5 release page",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "Rev.5 release 5.2.0, 2025-08-27, per prior source index; detailed procedures not independently reviewed"
+    },
+    {
+      "id": "NI02",
+      "title": "SP 800-53 controls and assessment downloads",
+      "url": "https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/downloads",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "Rev.5 release 5.2.0, 2025-08-27, per prior source index; detailed procedures not independently reviewed"
+    },
+    {
+      "id": "NI03",
+      "title": "2025 release 5.2.0 announcement",
+      "url": "https://csrc.nist.gov/News/2025/nist-releases-revision-to-sp-800-53-controls",
+      "mapping": [
+        "D05",
+        "D08"
+      ],
+      "status": "REFERENCE_ONLY",
+      "verification": "carried from prior PSI reference index; full text not archived",
+      "version_note": "Rev.5 release 5.2.0, 2025-08-27, per prior source index; detailed procedures not independently reviewed"
+    }
+  ],
+  "cards": [
+    {
+      "id": "RI-C04-01",
+      "title": "级联故障",
+      "content": {
+        "summary": "沿依赖图检查等待、负载转移、资源耗尽造成的故障传播。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            61,
+            62
+          ],
+          "locator": "PDF 文件页 61–62"
+        }
+      ]
+    },
+    {
+      "id": "RI-C05-01",
+      "title": "超时",
+      "content": {
+        "summary": "设等待边界；超时后写入可能已生效，先判断重试安全性。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            103,
+            107
+          ],
+          "locator": "PDF 文件页 103–107"
+        }
+      ]
+    },
+    {
+      "id": "RI-C05-02",
+      "title": "熔断器",
+      "content": {
+        "summary": "闭合、打开、半开探测；恢复阶段控制负载。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            107,
+            110
+          ],
+          "locator": "PDF 文件页 107–110"
+        }
+      ]
+    },
+    {
+      "id": "RI-C05-03",
+      "title": "舱壁隔离",
+      "content": {
+        "summary": "分隔共享容量，让关键工作不被故障流量耗尽。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            110,
+            113
+          ],
+          "locator": "PDF 文件页 110–113"
+        }
+      ]
+    },
+    {
+      "id": "RI-C05-04",
+      "title": "稳态运行",
+      "content": {
+        "summary": "跨发布周期检查持续运行与资源清理。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            113,
+            114
+          ],
+          "locator": "PDF 文件页 113–114"
+        }
+      ]
+    },
+    {
+      "id": "RI-C10-01",
+      "title": "控制平面",
+      "content": {
+        "summary": "单列实例放置、协调、管理等控制功能的依赖。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            201,
+            201
+          ],
+          "locator": "PDF 文件页 201–201"
+        }
+      ]
+    },
+    {
+      "id": "RI-C13-01",
+      "title": "面向部署的设计",
+      "content": {
+        "summary": "提前设计打包、接口版本、可重复发布。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            247,
+            247
+          ],
+          "locator": "PDF 文件页 247–247"
+        }
+      ]
+    },
+    {
+      "id": "RI-C14-01",
+      "title": "接口兼容性",
+      "content": {
+        "summary": "按旧消费者真实协议与数据约定验证变更。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            269,
+            270
+          ],
+          "locator": "PDF 文件页 269–270"
+        }
+      ]
+    },
+    {
+      "id": "RI-C17-01",
+      "title": "受控故障实验",
+      "content": {
+        "summary": "先定义可测稳态假设与对照，限制实验范围。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            335,
+            336
+          ],
+          "locator": "PDF 文件页 335–336"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C02-01",
+      "title": "小批量",
+      "content": {
+        "summary": "缩短反馈时间，同时权衡检查成本。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            86,
+            87
+          ],
+          "locator": "PDF 文件页 86–87"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C03-01",
+      "title": "可替换实例",
+      "content": {
+        "summary": "标准实例可重建，减少独特配置依赖。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            102,
+            103
+          ],
+          "locator": "PDF 文件页 102–103"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C04-01",
+      "title": "基础设施变更测试",
+      "content": {
+        "summary": "配置变更可独立测试和撤销。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            134,
+            135
+          ],
+          "locator": "PDF 文件页 134–135"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C16-01",
+      "title": "服务需求与责任",
+      "content": {
+        "summary": "确认目标、时间、预算、待定事项责任人。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            398,
+            399
+          ],
+          "locator": "PDF 文件页 398–399"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C20-01",
+      "title": "持续交付反馈",
+      "content": {
+        "summary": "逐次构建测试，减少人工交接等待。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            483,
+            484
+          ],
+          "locator": "PDF 文件页 483–484"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C22-01",
+      "title": "灾难恢复风险分析",
+      "content": {
+        "summary": "按失效场景、概率、影响及缓解效果确定恢复优先级。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            524,
+            525
+          ],
+          "locator": "PDF 文件页 524–525"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C28-01",
+      "title": "事件受理流程",
+      "content": {
+        "summary": "统一收集、评估、处理、验证，按新证据回溯。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            668,
+            669
+          ],
+          "locator": "PDF 文件页 668–669"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C29-01",
+      "title": "诊断真实问题",
+      "content": {
+        "summary": "先确认用户任务，区分临时恢复与根因。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            696,
+            697
+          ],
+          "locator": "PDF 文件页 696–697"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C32-01",
+      "title": "变更风险协调",
+      "content": {
+        "summary": "审查风险、冲突与变更后责任。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            741,
+            741
+          ],
+          "locator": "PDF 文件页 741–741"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C38-01",
+      "title": "实时与历史监控",
+      "content": {
+        "summary": "区分当前故障、历史趋势、采集失效与数据缺失。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            868,
+            869
+          ],
+          "locator": "PDF 文件页 868–869"
+        }
+      ]
+    },
+    {
+      "id": "PSNA-C44-01",
+      "title": "按恢复需求定备份",
+      "content": {
+        "summary": "按误删、完整恢复、归档需求验证备份可用性。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            1017,
+            1018
+          ],
+          "locator": "PDF 文件页 1017–1018"
+        }
+      ]
+    },
+    {
+      "id": "RD-C01-01",
+      "title": "数据库回归测试",
+      "content": {
+        "summary": "建立可重复行为基线，证明测试能够暴露缺陷。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            28,
+            29
+          ],
+          "locator": "PDF 文件页 28–29"
+        }
+      ]
+    },
+    {
+      "id": "RD-C02-01",
+      "title": "数据库重构的语义边界",
+      "content": {
+        "summary": "保持业务行为与信息语义；新增语义另作转换。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            36,
+            36
+          ],
+          "locator": "PDF 文件页 36–36"
+        }
+      ]
+    },
+    {
+      "id": "RD-C03-01",
+      "title": "新旧模式并存",
+      "content": {
+        "summary": "过渡窗口兼容旧入口与新入口，维持一致。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            56,
+            57
+          ],
+          "locator": "PDF 文件页 56–57"
+        }
+      ]
+    },
+    {
+      "id": "RD-C03-02",
+      "title": "迁移前中后测试",
+      "content": {
+        "summary": "迁移前基线、迁移中数据核对、部署后读写验证。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            58,
+            58
+          ],
+          "locator": "PDF 文件页 58–58"
+        }
+      ]
+    },
+    {
+      "id": "RD-C03-03",
+      "title": "迁移源数据与消费者",
+      "content": {
+        "summary": "拆分搬迁清洗和消费者升级，盘点全部消费者。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            63,
+            64
+          ],
+          "locator": "PDF 文件页 63–64"
+        }
+      ]
+    },
+    {
+      "id": "RD-C04-01",
+      "title": "清理废弃模式",
+      "content": {
+        "summary": "确认消费者切换后再移除旧结构及同步机制。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            77,
+            77
+          ],
+          "locator": "PDF 文件页 77–77"
+        }
+      ]
+    },
+    {
+      "id": "RD-C05-01",
+      "title": "迁移标识与执行顺序",
+      "content": {
+        "summary": "稳定唯一迁移 ID、前置依赖、避免冲突。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            81,
+            82
+          ],
+          "locator": "PDF 文件页 81–82"
+        }
+      ]
+    },
+    {
+      "id": "RD-C06-01",
+      "title": "列重命名的过渡",
+      "content": {
+        "summary": "新旧列并存、同步及关联消费者检查。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            129,
+            130
+          ],
+          "locator": "PDF 文件页 129–130"
+        }
+      ]
+    },
+    {
+      "id": "RD-C07-01",
+      "title": "查找表与数据质量",
+      "content": {
+        "summary": "增加约束前核对旧数据。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            165,
+            166
+          ],
+          "locator": "PDF 文件页 165–166"
+        }
+      ]
+    },
+    {
+      "id": "RD-C08-01",
+      "title": "外键约束与检查时点",
+      "content": {
+        "summary": "核对即时或延迟约束的实际支持与变更次序。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            205,
+            207
+          ],
+          "locator": "PDF 文件页 205–207"
+        }
+      ]
+    },
+    {
+      "id": "RD-C09-01",
+      "title": "数据库访问边界",
+      "content": {
+        "summary": "通过读写接口或视图管理消费者兼容性。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            230,
+            230
+          ],
+          "locator": "PDF 文件页 230–230"
+        }
+      ]
+    },
+    {
+      "id": "RD-C11-01",
+      "title": "数据库转换",
+      "content": {
+        "summary": "新功能语义与保持原行为的重构分开验收。"
+      },
+      "support": "source",
+      "upstream_status": "verified",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            286,
+            286
+          ],
+          "locator": "PDF 文件页 286–286"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R01",
+      "title": "熔断与舱壁联合审查",
+      "content": {
+        "action": "为请求设置等待边界，验证资源隔离与熔断恢复。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            107,
+            110
+          ],
+          "locator": "PDF 文件页 107–110"
+        },
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            110,
+            113
+          ],
+          "locator": "PDF 文件页 110–113"
+        },
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            103,
+            107
+          ],
+          "locator": "PDF 文件页 103–107"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R02",
+      "title": "约束故障实验范围",
+      "content": {
+        "action": "限制故障实验范围，对比实验与对照。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            335,
+            336
+          ],
+          "locator": "PDF 文件页 335–336"
+        },
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            868,
+            869
+          ],
+          "locator": "PDF 文件页 868–869"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R03",
+      "title": "分批发布",
+      "content": {
+        "action": "按依赖形成可独立判断的批次，记录放量及停止依据。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            86,
+            87
+          ],
+          "locator": "PDF 文件页 86–87"
+        },
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            483,
+            484
+          ],
+          "locator": "PDF 文件页 483–484"
+        },
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            247,
+            247
+          ],
+          "locator": "PDF 文件页 247–247"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R04",
+      "title": "演练实际恢复",
+      "content": {
+        "action": "隔离环境恢复服务和依赖，测量时间及数据完整性。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            524,
+            525
+          ],
+          "locator": "PDF 文件页 524–525"
+        },
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            1017,
+            1018
+          ],
+          "locator": "PDF 文件页 1017–1018"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R05",
+      "title": "核实报障目标",
+      "content": {
+        "action": "先核实用户任务，区分症状与根因。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            668,
+            669
+          ],
+          "locator": "PDF 文件页 668–669"
+        },
+        {
+          "source_id": "PSNA",
+          "pdf_range": [
+            696,
+            697
+          ],
+          "locator": "PDF 文件页 696–697"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R06",
+      "title": "共享数据库切换",
+      "content": {
+        "action": "兼容入口、混跑回填、分批切换，确认旧消费者退出后清理。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            56,
+            57
+          ],
+          "locator": "PDF 文件页 56–57"
+        },
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            63,
+            64
+          ],
+          "locator": "PDF 文件页 63–64"
+        },
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            77,
+            77
+          ],
+          "locator": "PDF 文件页 77–77"
+        },
+        {
+          "source_id": "RI",
+          "pdf_range": [
+            269,
+            270
+          ],
+          "locator": "PDF 文件页 269–270"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R07",
+      "title": "分开验收重构与转换",
+      "content": {
+        "action": "原行为与新增语义分别验证，条件允许时分步部署。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            36,
+            36
+          ],
+          "locator": "PDF 文件页 36–36"
+        },
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            286,
+            286
+          ],
+          "locator": "PDF 文件页 286–286"
+        },
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            58,
+            58
+          ],
+          "locator": "PDF 文件页 58–58"
+        }
+      ]
+    },
+    {
+      "id": "OPS-R08",
+      "title": "确认外键变更的中间状态",
+      "content": {
+        "action": "核对存量、记录修复策略，验证启用约束时的顺序。"
+      },
+      "support": "derived",
+      "upstream_status": "candidate",
+      "status": "candidate",
+      "evidence_level": "REFERENCE_ONLY",
+      "representation": "condensed routing; consult exact imported card for inputs, exceptions and validation",
+      "evidence": [
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            205,
+            207
+          ],
+          "locator": "PDF 文件页 205–207"
+        },
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            165,
+            166
+          ],
+          "locator": "PDF 文件页 165–166"
+        },
+        {
+          "source_id": "RD",
+          "pdf_range": [
+            81,
+            82
+          ],
+          "locator": "PDF 文件页 81–82"
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "PSI01",
+      "title": "D04 服务生命周期",
+      "source_ids": [
+        "MS01",
+        "MS02",
+        "PY01",
+        "PY02"
+      ],
+      "card_ids": [
+        "RI-C05-01",
+        "RI-C05-04",
+        "PSNA-C03-01",
+        "OPS-R04"
+      ],
+      "content": {
+        "summary": "区分启动请求、实际就绪、原工作终态和确认退出；以真实业务状态协调接替，保持未确认工作。"
+      },
+      "status": "engineering_adaptation",
+      "evidence_level": "REFERENCE_ONLY"
+    },
+    {
+      "id": "PSI02",
+      "title": "D05 独立控制验证",
+      "source_ids": [
+        "MS03",
+        "MS04",
+        "MS05",
+        "MS06",
+        "PY03",
+        "NI01",
+        "NI02",
+        "NI03"
+      ],
+      "card_ids": [
+        "RI-C17-01",
+        "PSNA-C38-01",
+        "OPS-R02"
+      ],
+      "content": {
+        "summary": "在已授权的受控测试资源上比较配置、实际观察和独立结论；缺失事实仍为 UNKNOWN；不复制宽权限演示或增加审批。"
+      },
+      "status": "engineering_adaptation",
+      "evidence_level": "REFERENCE_ONLY"
+    },
+    {
+      "id": "PSI03",
+      "title": "D06 动态服务绑定",
+      "source_ids": [
+        "MS02",
+        "MS07",
+        "MS08",
+        "MS09",
+        "MS10",
+        "PY01"
+      ],
+      "card_ids": [
+        "RI-C10-01",
+        "RI-C13-01",
+        "RI-C14-01",
+        "PSNA-C04-01"
+      ],
+      "content": {
+        "summary": "由实际发布产物绑定既有服务，分别观测注册、启动请求和应用就绪；避免未来产物成为安装前提。"
+      },
+      "status": "engineering_adaptation",
+      "evidence_level": "REFERENCE_ONLY"
+    },
+    {
+      "id": "PSI04",
+      "title": "D07 旧任务迁移",
+      "source_ids": [
+        "NI01"
+      ],
+      "card_ids": [
+        "RD-C02-01",
+        "RD-C03-01",
+        "RD-C03-02",
+        "RD-C03-03",
+        "RD-C04-01",
+        "RD-C05-01",
+        "RD-C08-01",
+        "RD-C11-01",
+        "OPS-R06",
+        "OPS-R07",
+        "OPS-R08"
+      ],
+      "content": {
+        "summary": "区分站点首次部署、任务首次登记、原生首次求解；兼容读回、迁移、核对原账本和预算，再清理旧接口；未知历史不推断 FIRST。"
+      },
+      "status": "engineering_adaptation",
+      "evidence_level": "REFERENCE_ONLY"
+    },
+    {
+      "id": "PSI05",
+      "title": "D08 身份与产物所有权",
+      "source_ids": [
+        "MS03",
+        "MS04",
+        "MS05",
+        "MS06",
+        "MS08",
+        "MS10",
+        "PY03",
+        "NI01"
+      ],
+      "card_ids": [
+        "RD-C09-01",
+        "PSNA-C16-01"
+      ],
+      "content": {
+        "summary": "按产物明确可信所有者、合法生产与消费接口；原授权信任与派生产物区分，保留最小权限和实际验证；不因写入失败放宽保护。"
+      },
+      "status": "engineering_adaptation",
+      "evidence_level": "REFERENCE_ONLY"
+    },
+    {
+      "id": "PSI06",
+      "title": "F00–F03 连续联合验收",
+      "source_ids": [
+        "MS09",
+        "PY04",
+        "NI01"
+      ],
+      "card_ids": [
+        "RI-C04-01",
+        "RI-C17-01",
+        "PSNA-C20-01",
+        "PSNA-C29-01",
+        "RD-C01-01",
+        "OPS-R02",
+        "OPS-R03",
+        "OPS-R04",
+        "OPS-R05"
+      ],
+      "content": {
+        "summary": "从合法最小初始环境通过真实生产者到业务副作用；保留独立审核、原身份与预算，受控边界标注，正反例及恢复测试分开记录。"
+      },
+      "status": "engineering_adaptation",
+      "evidence_level": "REFERENCE_ONLY"
+    }
+  ],
+  "coverage": {
+    "textbook_sources": 3,
+    "concepts": 32,
+    "rules": 8,
+    "indexed_chapters": 84,
+    "partial_chapters": 27,
+    "index_only_chapters": 57,
+    "official_sources": 17,
+    "official_index_archive_sha256": "078d4f4233479ea6702a7ffe2bb2e9c601e577e27534da047a65c0537e265073",
+    "verification": "uploaded pack records selected passage review, no original PDFs or independent re-review; no full chapter coverage"
+  }
+}

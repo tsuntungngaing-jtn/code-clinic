@@ -1,4 +1,4 @@
-# Code Clinic v0.4.7
+# Code Clinic v0.4.8
 
 通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
@@ -68,3 +68,12 @@ python examples/system_reference.py -v
 ```
 
 便携参考实验的两个测试在隔离 Linux 环境运行通过，提交的示例文件 Git blob 与测试文件一致。真实 Windows 服务、独立隔离签署、Provider 和目标联合验收尚未验证；全仓回归未执行。不得将实验结果当作 Paper2Simu 的 ST-003 通过证据。
+
+## v0.4.8 生产系统集成（PSI）
+
+[PSI 知识包](references/production-integration-knowledge-pack/README.md) 合并生产运维教材32概念、8规则及17官方来源索引；6个工程模块覆盖服务生命周期、独立观察、动态绑定、历史迁移、产物所有权及连续验收。复用 SIE/BLE/MBT；不新增审批。完整原教材归档使用 SHA-256 导入，内置40条精简路由。所有工程使用 REFERENCE_ONLY，未宣称完整官方文档或原 PDF 已复核。
+
+```sh
+python scripts/clinic_knowledge.py --psi PSI01 PSI04 OPS-R06 RD-C03-02
+python scripts/import_production_pack.py /path/to/production-operations-knowledge-pack.zip
+```
