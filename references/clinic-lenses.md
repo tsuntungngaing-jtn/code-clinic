@@ -33,3 +33,7 @@
 每个候选机制记录 `purpose / confirmed_requirement / external_constraint / owner / consumers / failure_effect / remove_counterexample / decision / tests / rollback`。
 
 只有验证其与当前操作无关、且删除后仍保护所有真实不变量，才删除。若外部资源真实性未知，记录不确定性，不将未知等同于可安全执行。旧设计可以修改，真实权限和专业合同不可擅自改动。
+
+## MBT 横向验收（v0.4.5）
+
+MBT 不增加第九个诊疗视角。L01 定义需求、L04 映射生产者及消费者、L06 建模、L07 观测原账本、L08 检查性质；统一以实际入口、独立 oracle 和必需完整旅程验证实现。详见 `model-based-testing/playbook.md`。

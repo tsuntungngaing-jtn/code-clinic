@@ -1,3 +1,9 @@
+# Code Clinic v0.4.5 — scope
+
+MBT adds eight self-test methods and one read-only path planner CLI to existing CI. At authoring, exact-head CI is NOT_RUN; consult actual GitHub Actions. No external MBT framework or target-project test executed by this skill update. The source index distinguishes reviewed landing pages from catalog-only references. Tool smoke results and target conformance are separate.
+
+---
+
 # Code Clinic v0.2.0 — verification scope
 
 The v0.1.0 historical validation follows unchanged below. v0.2.0 adds 7 unittest cases (25 expected total, not an executed count), plus runtime knowledge CLI smoke coverage in the existing four OS/Python CI jobs. Check actual logs for the exact v0.2.0 commit. At authoring, tests and CI results are NOT_RUN; no external SDK, target project, field execution or independent review is claimed. New rule metadata checks do not establish target-system correctness. Official URLs were checked 2026-12-10; online docs may change.

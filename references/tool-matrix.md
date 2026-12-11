@@ -11,6 +11,7 @@
 | 数据 | SQLite 原生工具、目标 DB 的只读诊断 | clinic_db.py | 结构/完整性不证明业务不变量 |
 | 形式化 | Statechart 工具、TLA+/TLC、P | clinic_model.py | 有限图不证明一般公平活性 |
 | 测试 | pytest、Hypothesis、原生测试框架 | unittest、最小反例 | 受控环境与现场区分 |
+| MBT | Hypothesis stateful、GraphWalker；.NET 可参考 Accordant | clinic_mbt.py 候选 + 项目真实入口适配器 | 计划覆盖非实际覆盖；不证明公平活性或现场通过 |
 | 变异 | mutmut、隔离源码定向变异 | 手工变异后跑真实测试 | 非完整变异覆盖 |
 | 部署与连接 | MCP Inspector、Windows Sysinternals、系统原生诊断 | 已授权只读现场证据 | 不可访问写 NOT_RUN |
 | 减法重构 | deslop-please（若实际安装且已读其说明） | L05 机制逐项审查 | 不以代码行数单独衡量复杂度 |

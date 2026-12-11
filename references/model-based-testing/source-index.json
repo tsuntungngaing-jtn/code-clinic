@@ -1,0 +1,56 @@
+{
+  "version": "0.4.5",
+  "status": "REFERENCE_ONLY",
+  "checked": "2026-12-11",
+  "sources": [
+    {
+      "id": "MBT-S01",
+      "title": "ISTQB CT-MBT v1.1 official curriculum landing page",
+      "url": "https://istqb.org/certifications/certified-tester-model-based-tester-ct-mbt/",
+      "use": "model design, risk-based test selection, adaptation and deployment",
+      "limit": "Official curriculum outline; not a full syllabus review. Certification retires 2027-01-01."
+    },
+    {
+      "id": "MBT-S02",
+      "title": "Hypothesis stateful testing",
+      "url": "https://hypothesis.readthedocs.io/en/latest/stateful.html",
+      "use": "generated operation sequences, independent reference model, rules, invariants and shrinking",
+      "limit": "Check installed version; not run against target."
+    },
+    {
+      "id": "MBT-S03",
+      "title": "GraphWalker model-based testing",
+      "url": "https://github.com/GraphWalker/graphwalker-rs/blob/main/doc/model-based-testing.md",
+      "use": "graph paths, coverage criteria, mapping abstract steps to implementation",
+      "limit": "No GraphWalker installation or execution."
+    },
+    {
+      "id": "MBT-S04",
+      "title": "Microsoft Research Spec Explorer",
+      "url": "https://www.microsoft.com/en-us/research/project/model-based-testing-with-specexplorer/",
+      "use": "model-derived conformance testing",
+      "limit": "Historical approach, not a recommended new Python dependency."
+    },
+    {
+      "id": "MBT-S05",
+      "title": "Hypothesis repository agent command",
+      "url": "https://github.com/HypothesisWorks/hypothesis/blob/master/.claude/commands/hypothesis.md",
+      "use": "optional external agent guidance for stateful properties and independent oracles",
+      "limit": "Search-indexed reference only; not vendored or executed."
+    },
+    {
+      "id": "MBT-S06",
+      "title": "awesome-qa-skills",
+      "url": "https://github.com/naodeng/awesome-qa-skills",
+      "use": "discover model-based-testing and complementary QA skills",
+      "limit": "Catalog only; PolyForm Noncommercial license; no copying or installation."
+    },
+    {
+      "id": "MBT-S07",
+      "title": "Microsoft Accordant agent setup",
+      "url": "https://github.com/microsoft/accordant/blob/main/agent/INSTALL.md",
+      "use": "reference for execution bindings, independent state and asynchronous/concurrent testing",
+      "limit": ".NET-specific; setup guide reviewed, individual skills not audited or installed."
+    }
+  ]
+}

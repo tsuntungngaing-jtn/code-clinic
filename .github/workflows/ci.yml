@@ -27,14 +27,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - name: Run textbook and runtime regression suites
+      - name: Run all regression suites including MBT
         run: python -m unittest discover -s tests -v
-      - name: Smoke-test all five diagnostic CLIs
+      - name: Smoke-test diagnostic CLIs
         run: |
           python scripts/clinic_scan.py scripts
           python -c "import sqlite3; from contextlib import closing; from pathlib import Path; p=Path('clinic-ci.sqlite'); assert not p.exists(); c=sqlite3.connect(p); c.execute('CREATE TABLE jobs (id INTEGER PRIMARY KEY)'); c.commit(); c.close()"
           python scripts/clinic_db.py clinic-ci.sqlite --quick-check
           python scripts/clinic_model.py examples/entry-model.json
+          python scripts/clinic_mbt.py examples/mbt-model.json
           python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
           python scripts/clinic_knowledge.py --runtime ARE01 ARE06
           python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02

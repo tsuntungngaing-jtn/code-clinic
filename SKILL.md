@@ -1,8 +1,8 @@
 ---
 name: code-clinic
-description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook and official agent-runtime engineering knowledge packs.
+description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook, agent engineering and model-based acceptance testing guidance.
 metadata:
-  version: "0.3.0"
+  version: "0.4.5"
   language: "zh-CN, en"
   knowledge-status: "candidate"
   runtime-knowledge-status: "engineering_adaptation / REFERENCE_ONLY"
@@ -72,6 +72,12 @@ metadata:
 
 涉及 Agent 规划、独立科学判断、工具调用、任务派生、持久化或 Agent 评估，除 ARE 规程外，读 `references/agent-engineering-knowledge-pack/README.md`、`playbook.md`，按问题查 `--agent`。来自用户上传的81张候选卡；Git 内提供18条精简路由规则，完整原包通过指定 ZIP 校验导入，不把引用卡当作已独立验证。优先明确任务目标/输出、上下文选择、确定性编排/动态判断边界、独立角色、阶段产物、实际工具调用和完成条件。会话、业务状态和外部操作账本分别恢复。先机械评估、再领域评估，保留失败切片；不以提示或模型评分替代实际副作用、授权或现场证据。Windows 生命周期仍按 ARE07 和实际平台核对。只扩展现有诊疗流程，不创建新开发编号或运行门禁。
 
+## 系统级模型验收驱动（MBT，v0.4.5）
+
+对多组件整合、无人值守、历史恢复、连续失败或首次上机/交付前最终开发，FULL_AUDIT + REPAIR **必须**先读 `references/model-based-testing/README.md`、`playbook.md`，将 MB01–MB08 映射至原 AUD01–08。先冻结有限交付范围和必要场景，再一次性审查所有生产者→消费者→实际副作用缺口，集中整改，最后从真实入口执行完整联合正负例。不得将局部补丁、模型通过或 CI 绿当作整系统交付。
+
+沿用现有需求编号、状态所有者及 ARE/AR；独立参考模型与实现分离。生成状态/转换/相邻转换对及命名端到端测试候选，使用实际入口适配器与可观察 oracle 验证；Python 优先复用 pytest/unittest、可用时 Hypothesis stateful；TLA+ 检查模型性质，变异检查测试灵敏度。记录 planned vs observed vs assertion-passed coverage、未连接边、真实环境边界和精确 HEAD。仅当冻结的必需软件场景全部通过才能建议候选冻结。不要把软件缺口改称现场依赖，不因新发现的非必要扩展无限延长开发。仅局部 TRIAGE 时按需选用，不新增运行时门禁。
+
 ## 核心诊疗原则
 
 1. 每个门禁/字段/状态明确目的、输入、输出、状态所有者、真正约束和后果。无消费者或无用户需求的机制是审查候选，不可仅凭静态结果删除。
@@ -90,6 +96,7 @@ metadata:
 python scripts/clinic_scan.py /path/to/repo
 python scripts/clinic_db.py /path/to/copied.sqlite
 python scripts/clinic_model.py examples/entry-model.json
+python scripts/clinic_mbt.py examples/mbt-model.json
 python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
 python scripts/clinic_knowledge.py --runtime ARE01 ARE06
 python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02
@@ -100,6 +107,7 @@ python -m unittest discover -s tests -v
 - `clinic_scan`：Python AST 模块/内部导入、SCC、重复函数名与动态导入提示；不是全语言 ARCADE，也不是调用可达性证明。
 - `clinic_db`：只读 SQLite 元数据和完整性检查；不读取业务行，不创建/修改账本。优先使用可信离线副本；活动数据库须使用一致快照，不擅自复制 WAL 数据库。
 - `clinic_model`：有限显式图的可达性、安全反例、无法到达目标的状态和非目标循环提示；不是 TLA+ 公平活性证明。
+- `clinic_mbt`：有限显式图路径候选、必需旅程及映射缺口；不会执行目标或证明实现覆盖。
 - `clinic_knowledge`：默认检索原教材包，不提升 candidate；`--runtime` 检索 ARE 工程适配规则，附来源索引，不将 REFERENCE_ONLY 提升为目标证据。
 - `clinic_validate`：检查报告结构、状态和证据引用；结构通过不证明结论真实。
 

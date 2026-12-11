@@ -1,4 +1,4 @@
-# Code Clinic v0.3.0
+# Code Clinic v0.4.5
 
 通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
@@ -20,7 +20,7 @@
 - `references/agent-runtime-knowledge-pack/`：15 份官方文档索引、8 张 ARE 工程规则、AR01–12 适用验收与定向变异规程。
 - `references/tool-matrix.md`：外部工具与实际验证边界。
 - `references/textbook-knowledge-pack/`：原始10文件原样保留。
-- `scripts/`：五个 Python 3.10+ 标准库 CLI。
+- `scripts/`：Python 3.10+ 标准库 CLI。
 - `assets/`：报告 Markdown 模板及 JSON Schema。
 - `examples/`：有限状态图和报告示例，不是实际项目证据。
 - `tests/`：原有18项及新增 ARE 知识包回归测试。
@@ -33,6 +33,7 @@ python -m unittest discover -s tests -v
 python scripts/clinic_scan.py /path/to/repo
 python scripts/clinic_db.py /path/to/consistent-offline.sqlite --quick-check
 python scripts/clinic_model.py examples/entry-model.json
+python scripts/clinic_mbt.py examples/mbt-model.json
 python scripts/clinic_knowledge.py dd-rule-02 sr-rule-02
 python scripts/clinic_knowledge.py --runtime ARE01 ARE06
 python scripts/clinic_validate.py examples/clinic-report.json
@@ -47,3 +48,7 @@ python scripts/clinic_validate.py examples/clinic-report.json
 ## v0.3.0 Agent 工程知识接入
 
 使用 `references/agent-engineering-knowledge-pack/playbook.md`，按需运行 `python scripts/clinic_knowledge.py --agent r-route book-prompt-rule-02`。Git 内含18条路由卡及原始 ZIP 的 SHA-256 清单；完整81张源卡通过 `python scripts/clinic_import_agent.py /path/to/agent-engineering-knowledge-pack.zip` 原样导入。未导入时不得声称完整原包已部署。现有教材及 ARE 不变；候选知识不升级为生产证据。
+
+## v0.4.5 模型验收驱动开发
+
+新增 [MBT 知识包与规程](references/model-based-testing/README.md)，用于首次交付和复杂系统整合。以有限必需场景、真实入口的模型一致性测试和实际副作用作为验收，不再用零散补丁代表最终交付。内置 clinic_mbt.py 仅生成有限图候选；目标执行适配器由项目实际测试实现。外部 Skill/框架不随包安装。保留 v0.3.0 的所有知识和工具。

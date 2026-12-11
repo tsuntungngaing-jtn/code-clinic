@@ -46,3 +46,7 @@
 ## Agent Runtime 扩展（适用时）
 
 读 `agent-runtime-knowledge-pack/playbook.md`，按 ARE01–08 选择规则。把 producer/artifact/consumer/effect、稳定身份与实例身份、原始操作及预算、独立审核证据写入原 AUD03/04/06/07/08；AR01–12 纳入原验收表，不增加额外审批阶段。
+
+## 系统级 MBT 扩展（复杂整合/首次交付必读）
+
+读 `model-based-testing/playbook.md`。MB01–08 映射原 AUD；先冻结范围、统一行为模型、完整映射缺口和必需场景，再集中实现、真实入口联合验收。区分计划路径、实际覆盖、断言通过与 FIELD_PASS；不以局部补丁或抽象模型代替整个系统。

@@ -1,0 +1,161 @@
+{
+  "schema": "clinic-mbt/1",
+  "states": [
+    "READY",
+    "ACTIVE",
+    "UNKNOWN",
+    "DONE",
+    "DENIED"
+  ],
+  "initial": "READY",
+  "requirements": [
+    "R-start",
+    "R-recover",
+    "R-deny",
+    "R-idempotent"
+  ],
+  "transitions": [
+    {
+      "id": "start",
+      "from": "READY",
+      "event": "valid input",
+      "to": "ACTIVE",
+      "requirements": [
+        "R-start"
+      ],
+      "oracle": "one original operation",
+      "binding": {
+        "entry": "example only: submit/observe",
+        "producer": "example producer",
+        "artifact": "example ledger",
+        "consumer": "example worker",
+        "observer": "example durable observation",
+        "test": "example adapter not implemented",
+        "source": "illustrative only"
+      }
+    },
+    {
+      "id": "lose",
+      "from": "ACTIVE",
+      "event": "lost response",
+      "to": "UNKNOWN",
+      "requirements": [
+        "R-recover"
+      ],
+      "oracle": "original id retained",
+      "binding": {
+        "entry": "example only: submit/observe",
+        "producer": "example producer",
+        "artifact": "example ledger",
+        "consumer": "example worker",
+        "observer": "example durable observation",
+        "test": "example adapter not implemented",
+        "source": "illustrative only"
+      }
+    },
+    {
+      "id": "reconcile",
+      "from": "UNKNOWN",
+      "event": "read original effect",
+      "to": "DONE",
+      "requirements": [
+        "R-recover"
+      ],
+      "oracle": "no duplicate effect",
+      "binding": {
+        "entry": "example only: submit/observe",
+        "producer": "example producer",
+        "artifact": "example ledger",
+        "consumer": "example worker",
+        "observer": "example durable observation",
+        "test": "example adapter not implemented",
+        "source": "illustrative only"
+      }
+    },
+    {
+      "id": "finish",
+      "from": "ACTIVE",
+      "event": "finish",
+      "to": "DONE",
+      "requirements": [
+        "R-start"
+      ],
+      "oracle": "result persisted",
+      "binding": {
+        "entry": "example only: submit/observe",
+        "producer": "example producer",
+        "artifact": "example ledger",
+        "consumer": "example worker",
+        "observer": "example durable observation",
+        "test": "example adapter not implemented",
+        "source": "illustrative only"
+      }
+    },
+    {
+      "id": "deny",
+      "from": "READY",
+      "event": "invalid input",
+      "to": "DENIED",
+      "requirements": [
+        "R-deny"
+      ],
+      "oracle": "zero external effects",
+      "binding": {
+        "entry": "example only: submit/observe",
+        "producer": "example producer",
+        "artifact": "example ledger",
+        "consumer": "example worker",
+        "observer": "example durable observation",
+        "test": "example adapter not implemented",
+        "source": "illustrative only"
+      }
+    },
+    {
+      "id": "repeat",
+      "from": "DONE",
+      "event": "repeat original request",
+      "to": "DONE",
+      "requirements": [
+        "R-idempotent"
+      ],
+      "oracle": "one original effect",
+      "binding": {
+        "entry": "example only: submit/observe",
+        "producer": "example producer",
+        "artifact": "example ledger",
+        "consumer": "example worker",
+        "observer": "example durable observation",
+        "test": "example adapter not implemented",
+        "source": "illustrative only"
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "id": "happy",
+      "steps": [
+        "start",
+        "finish",
+        "repeat"
+      ],
+      "goal": "DONE"
+    },
+    {
+      "id": "recovery",
+      "steps": [
+        "start",
+        "lose",
+        "reconcile",
+        "repeat"
+      ],
+      "goal": "DONE"
+    },
+    {
+      "id": "negative",
+      "steps": [
+        "deny"
+      ],
+      "goal": "DENIED"
+    }
+  ]
+}
