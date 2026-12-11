@@ -1,8 +1,8 @@
 ---
 name: code-clinic
-description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook, agent engineering and model-based acceptance testing guidance.
+description: Diagnose, repair, simplify and verify software systems, algorithms, data structures, databases, state machines and agent workflows. Use for recurring bugs, green CI with broken real execution, architecture drift, deadlocks, inconsistent state, deployment and recovery failures, code review, or full-stack health checks. Integrates Trellis, SRE, EDR, ARCADE-style dependency analysis, deslop-please-style simplification, Statecharts, Simple Database principles and TLA+ with source-indexed textbook, agent engineering and model-based acceptance testing and bootstrap/lifecycle engineering guidance.
 metadata:
-  version: "0.4.5"
+  version: "0.4.6"
   language: "zh-CN, en"
   knowledge-status: "candidate"
   runtime-knowledge-status: "engineering_adaptation / REFERENCE_ONLY"
@@ -77,6 +77,12 @@ metadata:
 对多组件整合、无人值守、历史恢复、连续失败或首次上机/交付前最终开发，FULL_AUDIT + REPAIR **必须**先读 `references/model-based-testing/README.md`、`playbook.md`，将 MB01–MB08 映射至原 AUD01–08。先冻结有限交付范围和必要场景，再一次性审查所有生产者→消费者→实际副作用缺口，集中整改，最后从真实入口执行完整联合正负例。不得将局部补丁、模型通过或 CI 绿当作整系统交付。
 
 沿用现有需求编号、状态所有者及 ARE/AR；独立参考模型与实现分离。生成状态/转换/相邻转换对及命名端到端测试候选，使用实际入口适配器与可观察 oracle 验证；Python 优先复用 pytest/unittest、可用时 Hypothesis stateful；TLA+ 检查模型性质，变异检查测试灵敏度。记录 planned vs observed vs assertion-passed coverage、未连接边、真实环境边界和精确 HEAD。仅当冻结的必需软件场景全部通过才能建议候选冻结。不要把软件缺口改称现场依赖，不因新发现的非必要扩展无限延长开发。仅局部 TRIAGE 时按需选用，不新增运行时门禁。
+
+## 自举与生命周期工程（BLE，v0.4.6）
+
+遇到安装后无法执行、入口缺失、首次登记、持续 HOLD、重启或跨版本失败，必须读取 `references/bootstrap-lifecycle/playbook.md`，结合 ARE/AR 与 MBT 执行 BLE01–08。冻结最小合法初始环境和下一可观测业务目标；追踪每个必需生产者、消费者及真实副作用。区分一次性基础节点授权和日常任务自动执行。缺少默认路径不是 FIRST；在实际授权内实现登记、启动、发现、重绑、恢复和幂等协调，而不只是准确拒绝。不能用真实缺失的权限或独立判断冒充已满足条件。
+
+固定适用 B01–B08 联合验收，尤其要求从空项目登记与合法节点委托出发，经实际生产者到真实消费者，并越过已复现的原始阻断；必要 OS/AI/vendor 边界可受控，但不能预制被测登记、回执或模拟被测协调器。失败返回具体文件、函数、行号、异常/守卫、原始 OS 错误及缺失生产者。保留原始身份、历史和预算。通过下一站点的有限验收不等于全系统或现场完成；不因后续非必要范围阻止该站结案。BLE 是内部工程组合，不新增运行门禁，不默认引入第三方平台。
 
 ## 核心诊疗原则
 
