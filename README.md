@@ -1,4 +1,4 @@
-# Code Clinic v0.4.5
+# Code Clinic v0.4.6
 
 通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
@@ -52,3 +52,7 @@ python scripts/clinic_validate.py examples/clinic-report.json
 ## v0.4.5 模型验收驱动开发
 
 新增 [MBT 知识包与规程](references/model-based-testing/README.md)，用于首次交付和复杂系统整合。以有限必需场景、真实入口的模型一致性测试和实际副作用作为验收，不再用零散补丁代表最终交付。内置 clinic_mbt.py 仅生成有限图候选；目标执行适配器由项目实际测试实现。外部 Skill/框架不随包安装。保留 v0.3.0 的所有知识和工具。
+
+## v0.4.6 自举与生命周期工程（BLE）
+
+新增 [BLE01–08 规程与 B01–08 联合验收](references/bootstrap-lifecycle/playbook.md)。针对入口缺失、首次登记、服务重启和持续 HOLD：要求真实生产者、合法自举、幂等协调和实际消费者调用；从空项目登记验证越过原阻断，记录源码级失败证据。参考 Kubernetes、Windows SCM、Temporal、Slurm 的官方设计，不新增生产门禁或第三方依赖。保留 MBT、ARE/AR 和原八项视角。此版本为文档规程升级，未宣称目标项目或本次完整测试套件通过。
