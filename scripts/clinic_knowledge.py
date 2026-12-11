@@ -57,6 +57,21 @@ def system_lookup(terms):
     data=json.loads((root/'routing-cards.json').read_text(encoding='utf-8'))
     sources={x['id']:x for x in data['sources']}
     cards=data['cards']
+    original=root/'original'
+    if original.exists():
+        import hashlib
+        manifest=json.loads((root/'archive-manifest.json').read_text(encoding='utf-8'))
+        files=manifest['files']
+        if not original.is_dir() or set(p.name for p in original.iterdir())!=set(files) or any(
+                hashlib.sha256((original/name).read_bytes()).hexdigest()!=expected for name,expected in files.items()):
+            raise ValueError('original system textbook pack integrity mismatch')
+        cards=[json.loads(line) for f in ('concepts.jsonl','rules.jsonl','formula-index.jsonl')
+               for line in (original/f).read_text(encoding='utf-8').splitlines() if line.strip()]
+        sources={x['id']:x for x in json.loads((original/'source-index.json').read_text(encoding='utf-8'))['sources']}
+        for card in cards:
+            card['upstream_status']=card['status']
+            card['status']='candidate'
+            card['evidence_level']='REFERENCE_ONLY'
     if len(sources)!=3 or len(cards)!=31 or len({c['id'] for c in cards})!=31:
         raise ValueError('system routing coverage differs')
     for card in cards:
