@@ -1,4 +1,4 @@
-# Code Clinic v0.4.6
+# Code Clinic v0.4.7
 
 通用代码诊疗、数据系统体检、架构减法重构及验证 Skill。核心是「八项诊疗视角 × AUD01–AUD08」，不是八道门禁。适合 Agent 工具、仿真编排、数据库、业务软件和普通程序。
 
@@ -56,3 +56,15 @@ python scripts/clinic_validate.py examples/clinic-report.json
 ## v0.4.6 自举与生命周期工程（BLE）
 
 新增 [BLE01–08 规程与 B01–08 联合验收](references/bootstrap-lifecycle/playbook.md)。针对入口缺失、首次登记、服务重启和持续 HOLD：要求真实生产者、合法自举、幂等协调和实际消费者调用；从空项目登记验证越过原阻断，记录源码级失败证据。参考 Kubernetes、Windows SCM、Temporal、Slurm 的官方设计，不新增生产门禁或第三方依赖。保留 MBT、ARE/AR 和原八项视角。此版本为文档规程升级，未宣称目标项目或本次完整测试套件通过。
+
+## v0.4.7 系统级实施工程
+
+新增 [SIE 实施规程](references/system-implementation-knowledge-pack/playbook.md)，3 本教材的31条精简索引及官方 API 参考，保留原 AUD、BLE、MBT 和 ARE。完整原始教材包通过精确 SHA-256 导入；未导入时内置的是精简卡而非完整附件。
+
+```sh
+python scripts/clinic_knowledge.py --system WI1-C07 DDIA-C08 R04
+python scripts/import_system_pack.py "/path/to/textbook-knowledge-pack(1).zip"
+python examples/system_reference.py -v
+```
+
+便携参考实验的两个测试在隔离 Linux 环境运行通过，提交的示例文件 Git blob 与测试文件一致。真实 Windows 服务、独立隔离签署、Provider 和目标联合验收尚未验证；全仓回归未执行。不得将实验结果当作 Paper2Simu 的 ST-003 通过证据。
