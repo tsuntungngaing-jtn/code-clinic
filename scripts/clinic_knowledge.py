@@ -52,10 +52,24 @@ def agent_lookup(terms):
         raise ValueError('invalid agent routing card')
     return _match(cards,terms)
 
+def system_lookup(terms):
+    root=ROOT.parent/'system-implementation-knowledge-pack'
+    data=json.loads((root/'routing-cards.json').read_text(encoding='utf-8'))
+    sources={x['id']:x for x in data['sources']}
+    cards=data['cards']
+    if len(sources)!=3 or len(cards)!=31 or len({c['id'] for c in cards})!=31:
+        raise ValueError('system routing coverage differs')
+    for card in cards:
+        if card['status']!='candidate' or card['evidence_level']!='REFERENCE_ONLY' or not card['evidence']:
+            raise ValueError('system routing evidence must remain reference only')
+        card['sources']=[sources[e['source_id']] for e in card['evidence']]
+    return _match(cards,terms)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__);group=p.add_mutually_exclusive_group()
     group.add_argument('--runtime',action='store_true',help='query official runtime engineering adaptations')
     group.add_argument('--agent',action='store_true',help='query uploaded agent engineering reference or bundled routing cards')
+    group.add_argument('--system',action='store_true',help='query system implementation textbook routing cards')
     p.add_argument('terms',nargs='+');a=p.parse_args()
-    print(json.dumps((runtime_lookup if a.runtime else agent_lookup if a.agent else lookup)(a.terms),ensure_ascii=False,indent=2))
+    print(json.dumps((runtime_lookup if a.runtime else agent_lookup if a.agent else system_lookup if a.system else lookup)(a.terms),ensure_ascii=False,indent=2))
 if __name__=='__main__': main()
